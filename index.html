@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Rete Solare — Fornitura Energia, Servizi e Consulenza</title>
-  <meta name="description" content="Rete Solare: fornitura di energia elettrica, soluzioni chiare e trasparenti, servizi, simulatore, info utili e contatti." />
+  <meta name="description" content="Rete Solare: fornitura di energia elettrica e gas, soluzioni chiare e trasparenti, simulatore, info utili e consulenza dedicata." />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,203 +13,163 @@
     body {
       font-family: 'Plus Jakarta Sans', sans-serif;
       background-color: #ffffff;
-      color: #162b44;
+      color: #0a2540;
     }
-    .hero-sunsky {
-      background: linear-gradient(115deg, #6fb3df 0%, #89c4e8 53%, #f4e49c 53.2%, #f9eeaf 100%);
-    }
-    @media (max-width: 768px) {
-      .hero-sunsky {
-        background: linear-gradient(180deg, #74b7e2 0%, #89c4e8 72%, #f4e49c 72.2%, #f9eeaf 100%);
-      }
+    .hero-corporate {
+      background:
+        radial-gradient(circle at 82% 24%, rgba(245, 158, 11, 0.16) 0%, transparent 46%),
+        linear-gradient(125deg, #071b30 0%, #0a2540 58%, #10375c 100%);
     }
   </style>
 </head>
-<body class="bg-white text-[#162b44] antialiased">
+<body class="bg-white text-[#0a2540] antialiased">
 
-  <!-- TOP BAR SOCIAL -->
-  <div class="bg-white border-b border-slate-100">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-2 flex items-center justify-end gap-2">
-      <a href="#contatti" aria-label="Instagram" class="w-6 h-6 rounded-[3px] bg-[#2c73ad] hover:bg-[#215b8b] text-white flex items-center justify-center transition">
-        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-      </a>
-      <a href="#contatti" aria-label="LinkedIn" class="w-6 h-6 rounded-[3px] bg-[#2c73ad] hover:bg-[#215b8b] text-white flex items-center justify-center transition">
-        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
-      </a>
+  <!-- TOP BAR ISTITUZIONALE -->
+  <div class="bg-[#071b30] text-slate-300 border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-2 flex items-center justify-between text-[11px]">
+      <span class="hidden sm:inline tracking-wide text-slate-300">
+        Forniture Luce & Gas · Trasparenza ARERA · Consulenza Dedicata
+      </span>
+      <div class="ml-auto flex items-center gap-3">
+        <a href="mailto:info@retesolare.it" class="hover:text-[#f59e0b] transition">info@retesolare.it</a>
+        <span class="text-white/25">|</span>
+        <a href="#contatti" aria-label="Instagram" class="w-5 h-5 rounded-[3px] bg-white/10 hover:bg-[#f59e0b] hover:text-[#0a2540] text-white flex items-center justify-center transition">
+          <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </a>
+        <a href="#contatti" aria-label="LinkedIn" class="w-5 h-5 rounded-[3px] bg-white/10 hover:bg-[#f59e0b] hover:text-[#0a2540] text-white flex items-center justify-center transition">
+          <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+        </a>
+      </div>
     </div>
   </div>
 
-  <!-- HEADER & NAV -->
-  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-100">
+  <!-- HEADER & NAVBAR -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200/80">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between gap-4">
-      <!-- LOGO RETE SOLARE (Monogramma tipografico RS + Wordmark pulito) -->
-      <a href="#home" class="flex items-center gap-3 group shrink-0">
-        <span class="w-10 h-10 rounded-lg bg-gradient-to-br from-[#2c73ad] via-[#34989b] to-[#68a947] text-white font-extrabold text-sm tracking-tight flex items-center justify-center shadow-2xs transition-transform duration-200 group-hover:scale-105">
-          RS
-        </span>
-        <span class="text-lg sm:text-xl font-extrabold tracking-[0.04em] text-[#355c7d] uppercase">
-          Rete<span class="text-[#2c73ad]">Solare</span>
-        </span>
+      <!-- LOGO RETE SOLARE (Scudo/Orizzonte Solare Oro su Blu Profondo) -->
+      <a href="#home" class="flex items-center gap-3.5 group shrink-0">
+        <svg class="w-10 h-10 transition-transform duration-300 group-hover:scale-105" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="48" height="48" rx="10" fill="#0a2540"/>
+          <!-- Disco solare dorato -->
+          <path d="M13 28C13 21.9249 17.9249 17 24 17C30.0751 17 35 21.9249 35 28H13Z" fill="#f59e0b"/>
+          <!-- Linee orizzonte / rete energetica -->
+          <rect x="10" y="31" width="28" height="2.6" rx="1.3" fill="#ffffff"/>
+          <rect x="15" y="36" width="18" height="2.6" rx="1.3" fill="#f59e0b"/>
+          <!-- Punto zenitale -->
+          <circle cx="24" cy="11.5" r="2" fill="#f59e0b"/>
+        </svg>
+        <div class="leading-tight">
+          <span class="block text-lg sm:text-xl font-extrabold tracking-[0.06em] text-[#0a2540] uppercase">
+            RETE <span class="text-[#d97706]">SOLARE</span>
+          </span>
+          <span class="block text-[9.5px] font-bold tracking-[0.22em] text-slate-500 uppercase">
+            ENERGIA & CONSULENZA
+          </span>
+        </div>
       </a>
 
       <!-- Menu Desktop -->
-      <nav class="hidden md:flex items-center gap-7 text-[11px] font-bold uppercase tracking-[0.14em] text-[#2c73ad]">
-        <a href="#home" class="hover:text-[#162b44] transition">HOME</a>
-        <a href="#azienda" class="hover:text-[#162b44] transition">AZIENDA</a>
-        <a href="#servizi" class="hover:text-[#162b44] transition">SERVIZI</a>
-        <a href="#simulatore" class="hover:text-[#162b44] transition">SIMULATORE</a>
-        <a href="#info" class="hover:text-[#162b44] transition">INFO UTILI</a>
-        <a href="#contatti" class="hover:text-[#162b44] transition">CONTATTI</a>
+      <nav class="hidden lg:flex items-center gap-7 text-xs font-bold uppercase tracking-[0.12em] text-[#0a2540]">
+        <a href="#home" class="hover:text-[#d97706] transition">Home</a>
+        <a href="#azienda" class="hover:text-[#d97706] transition">Azienda</a>
+        <a href="#servizi" class="hover:text-[#d97706] transition">Servizi</a>
+        <a href="#simulatore" class="hover:text-[#d97706] transition">Simulatore</a>
+        <a href="#info" class="hover:text-[#d97706] transition">Info Utili</a>
+        <a href="#contatti" class="hover:text-[#d97706] transition">Contatti</a>
       </nav>
 
-      <!-- Mobile Menu Button -->
-      <button id="menuToggle" type="button" aria-label="Apri menu" class="md:hidden p-2 rounded border border-slate-200 text-[#2c73ad] hover:bg-slate-50">
-        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
-        </svg>
-      </button>
+      <!-- CTA + Mobile Button -->
+      <div class="flex items-center gap-2.5">
+        <a href="#simulatore" class="hidden sm:inline-flex items-center px-4 py-2.5 text-xs font-extrabold uppercase tracking-[0.1em] rounded-lg bg-[#f59e0b] hover:bg-[#d97706] text-[#0a2540] transition shadow-2xs">
+          Calcola Risparmio
+        </a>
+        <button id="menuToggle" type="button" aria-label="Apri menu" class="lg:hidden p-2 rounded-lg border border-slate-200 text-[#0a2540] hover:bg-slate-50">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
     </div>
 
     <!-- Menu Mobile -->
-    <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-slate-100 px-6 py-4 space-y-3 text-xs font-bold uppercase tracking-wider text-[#2c73ad]">
-      <a href="#home" class="block py-1">HOME</a>
-      <a href="#azienda" class="block py-1">AZIENDA</a>
-      <a href="#servizi" class="block py-1">SERVIZI</a>
-      <a href="#simulatore" class="block py-1">SIMULATORE</a>
-      <a href="#info" class="block py-1">INFO UTILI</a>
-      <a href="#contatti" class="block py-1">CONTATTI</a>
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-slate-200 px-6 py-4 space-y-3 text-xs font-bold uppercase tracking-wider text-[#0a2540]">
+      <a href="#home" class="block py-1 hover:text-[#d97706]">Home</a>
+      <a href="#azienda" class="block py-1 hover:text-[#d97706]">Azienda</a>
+      <a href="#servizi" class="block py-1 hover:text-[#d97706]">Servizi</a>
+      <a href="#simulatore" class="block py-1 hover:text-[#d97706]">Simulatore</a>
+      <a href="#info" class="block py-1 hover:text-[#d97706]">Info Utili</a>
+      <a href="#contatti" class="block py-1 hover:text-[#d97706]">Contatti</a>
     </div>
   </header>
 
-  <!-- HERO LUMINOSO AZZURRO / GIALLO SOLE -->
-  <section id="home" class="hero-sunsky relative overflow-hidden">
+  <!-- HERO CORPORATE BLU PROFONDO & ORO SOLARE -->
+  <section id="home" class="hero-corporate relative overflow-hidden">
     <div class="max-w-6xl mx-auto px-6 py-16 md:py-24">
-      <div class="max-w-xl">
-        <div class="mb-7 inline-flex items-center gap-3">
-          <span class="w-10 h-10 rounded-lg bg-white/25 border border-white/60 text-white font-extrabold text-sm tracking-tight flex items-center justify-center">
-            RS
-          </span>
-          <span class="text-xl sm:text-2xl font-extrabold tracking-[0.04em] text-white uppercase">
-            ReteSolare
-          </span>
-        </div>
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7 text-white">
+          <div class="inline-flex items-center gap-2 bg-white/10 border border-[#f59e0b]/40 rounded-full px-3.5 py-1 text-[11px] font-bold uppercase tracking-widest text-[#fbbf24] mb-6">
+            <span class="w-2 h-2 rounded-full bg-[#f59e0b]"></span>
+            Fornitura Energia Elettrica & Gas
+          </div>
 
-        <p class="text-lg sm:text-xl font-semibold text-white leading-snug max-w-md mb-4">
-          “L’energia più preziosa nasce dalla sinergia tra persone, idee e futuro.”
-        </p>
-
-        <h1 class="text-2xl sm:text-3xl font-extrabold text-[#26547c] leading-tight mb-7">
-          Scopri le offerte Rete Solare
-        </h1>
-
-        <div class="flex flex-wrap gap-3">
-          <a href="#contatti" class="inline-block border border-white text-white hover:bg-white hover:text-[#26547c] text-[11px] font-bold uppercase tracking-[0.14em] px-6 py-2.5 transition">
-            CONTATTI
-          </a>
-          <a href="#simulatore" class="inline-block bg-white/85 hover:bg-white text-[#26547c] text-[11px] font-bold uppercase tracking-[0.14em] px-6 py-2.5 transition">
-            SIMULATORE
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- BLOCCO AZIENDA / FORNITURA ENERGIA -->
-  <section id="azienda" class="bg-white">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6">
-      <div class="grid md:grid-cols-12 items-stretch">
-        <div class="md:col-span-6 bg-[#2c73ad] text-white p-10 sm:p-14 flex flex-col justify-center">
-          <span class="text-xs font-semibold uppercase tracking-[0.12em] text-blue-100 mb-2">
-            Rete Solare srl
-          </span>
-          <h2 class="text-2xl sm:text-3xl font-bold leading-tight mb-4">
-            Fornitura di energia elettrica
-          </h2>
-          <p class="text-xs sm:text-sm text-blue-50/95 leading-relaxed mb-7 max-w-md">
-            Soluzioni chiare, trasparenti e competitive, senza sorprese. Consulenza diretta, chiarezza contrattuale e assistenza dedicata per casa e impresa.
+          <p class="text-base sm:text-lg font-medium text-slate-200 leading-relaxed max-w-xl mb-3">
+            “Energia chiara ogni giorno, al fianco di chi vive e lavora.”
           </p>
-          <div>
-            <a href="#servizi" class="inline-block bg-[#68a947] hover:bg-[#579438] text-white text-[11px] font-bold uppercase tracking-[0.14em] px-6 py-2.5 transition">
-              SERVIZI
+
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-[1.15] mb-6">
+            Soluzioni energetiche trasparenti con <span class="text-[#f59e0b]">Rete Solare</span>
+          </h1>
+
+          <p class="text-sm sm:text-base text-slate-300 max-w-xl mb-8 leading-relaxed">
+            Gestione semplice delle forniture per famiglie, professionisti e aziende: condizioni chiare, nessun costo nascosto e un consulente sempre raggiungibile.
+          </p>
+
+          <div class="flex flex-wrap gap-3.5">
+            <a href="#servizi" class="inline-block bg-[#f59e0b] hover:bg-[#d97706] text-[#0a2540] text-xs font-extrabold uppercase tracking-[0.12em] px-7 py-3.5 rounded-lg transition shadow-sm">
+              Scopri i Servizi
+            </a>
+            <a href="#simulatore" class="inline-block bg-white/10 hover:bg-white/20 border border-white/30 text-white text-xs font-bold uppercase tracking-[0.12em] px-7 py-3.5 rounded-lg transition">
+              Simula Risparmio
+            </a>
+            <a href="#contatti" class="inline-block border border-white/75 text-white hover:bg-white hover:text-[#0a2540] text-xs font-bold uppercase tracking-[0.12em] px-7 py-3.5 rounded-lg transition">
+              Contatti
             </a>
           </div>
         </div>
 
-        <div id="servizi" class="md:col-span-6 bg-slate-50/60 p-10 sm:p-14 flex flex-col justify-center border-b md:border-b-0 md:border-r border-slate-100">
-          <span class="text-xs font-bold uppercase tracking-[0.14em] text-[#2c73ad] mb-2">
-            Servizi e Consulenza
-          </span>
-          <h3 class="text-xl sm:text-2xl font-bold text-[#162b44] mb-4">
-            Gestione semplice e trasparente delle tue forniture
-          </h3>
-          <ul class="space-y-3 text-xs sm:text-sm text-slate-600 leading-relaxed">
-            <li><strong class="text-[#162b44]">Fornitura Luce & Consulenza:</strong> condizioni chiare e leggibili per clienti domestici e business.</li>
-            <li><strong class="text-[#162b44]">Analisi Bolletta & Pratiche:</strong> supporto per attivazioni, volture, subentri e verifiche di fatturazione.</li>
-            <li><strong class="text-[#162b44]">Trasparenza ARERA:</strong> accesso rapido a tutele, standard di qualità, reclami e conciliazione.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SIMULATORE INTERATTIVO -->
-  <section id="simulatore" class="py-14 bg-white border-t border-slate-100">
-    <div class="max-w-5xl mx-auto px-6">
-      <div class="mb-8">
-        <span class="text-xs font-bold uppercase tracking-[0.14em] text-[#2c73ad]">Strumento Rapido</span>
-        <h2 class="text-2xl font-bold text-[#162b44] mt-1">Simulatore di Spesa e Risparmio Stimato</h2>
-      </div>
-
-      <div class="grid md:grid-cols-12 gap-6 items-stretch">
-        <div class="md:col-span-7 bg-[#f8fafc] border border-slate-200 p-6 sm:p-8 space-y-5">
-          <div class="grid sm:grid-cols-2 gap-4">
-            <div>
-              <label for="simTipo" class="block text-xs font-bold uppercase tracking-wider text-[#2c73ad] mb-1.5">Tipologia Utenza</label>
-              <select id="simTipo" class="w-full border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-[#162b44] focus:border-[#2c73ad] focus:outline-none">
-                <option value="domestico">Domestico</option>
-                <option value="business">Business / P.IVA</option>
-              </select>
-            </div>
-            <div>
-              <label for="simSpesa" class="block text-xs font-bold uppercase tracking-wider text-[#2c73ad] mb-1.5">Spesa Mensile Attuale (€)</label>
-              <input id="simSpesa" type="number" min="20" max="15000" step="5" value="120" class="w-full border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-[#162b44] focus:border-[#2c73ad] focus:outline-none" />
-            </div>
-          </div>
-
-          <div>
-            <div class="flex justify-between text-xs font-bold uppercase tracking-wider text-[#2c73ad] mb-1.5">
-              <label for="simKwh">Consumo Mensile Stimato</label>
-              <span id="simKwhLabel" class="text-[#68a947]">240 kWh</span>
-            </div>
-            <input id="simKwh" type="range" min="50" max="2500" step="10" value="240" class="w-full accent-[#2c73ad] cursor-pointer" />
-          </div>
-
-          <div class="pt-3 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3">
-            <span class="text-xs text-slate-500">* Stima indicativa a scopo orientativo.</span>
-            <button type="button" onclick="inviaSimulazione()" class="bg-[#2c73ad] hover:bg-[#215b8b] text-white text-[11px] font-bold uppercase tracking-[0.14em] px-5 py-2.5 transition">
-              INVIA AL FORM CONTATTI
-            </button>
-          </div>
-        </div>
-
-        <div class="md:col-span-5 bg-[#2c73ad] text-white p-6 sm:p-8 flex flex-col justify-between">
-          <div>
-            <span class="text-[11px] font-bold uppercase tracking-[0.14em] text-blue-100">Risultato Stimato</span>
-            <h3 class="text-lg font-bold mt-1 mb-5">Confronto Orientativo</h3>
-            <div class="space-y-3 text-xs sm:text-sm">
-              <div class="flex justify-between pb-2 border-b border-white/20">
-                <span class="text-blue-100">Spesa attuale / mese</span>
-                <span id="resAttuale" class="font-bold">€ 120,00</span>
+        <!-- Scheda Istituzionale Destra -->
+        <div class="lg:col-span-5">
+          <div class="bg-[#071b30]/90 text-white rounded-2xl p-7 sm:p-8 border border-white/15 border-t-4 border-t-[#f59e0b] shadow-2xl">
+            <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-6">
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-widest text-[#f59e0b]">Standard Rete Solare</span>
+                <h2 class="text-lg font-extrabold mt-0.5">Chiarezza in Ogni Voce</h2>
               </div>
-              <div class="flex justify-between pb-2 border-b border-white/20">
-                <span class="text-blue-100">Stima mensile</span>
-                <span id="resNuova" class="font-bold">€ 102,00</span>
+              <span class="px-2.5 py-1 rounded bg-[#f59e0b]/15 border border-[#f59e0b]/40 text-[10px] font-extrabold uppercase tracking-wider text-[#fbbf24]">
+                Casa & Impresa
+              </span>
+            </div>
+
+            <div class="space-y-4 text-xs sm:text-sm text-slate-200">
+              <div class="flex items-start gap-3.5">
+                <span class="w-6 h-6 rounded-md bg-[#f59e0b] text-[#0a2540] flex items-center justify-center text-xs font-extrabold shrink-0 mt-0.5">01</span>
+                <div>
+                  <strong class="block text-white">Condizioni Trasparenti</strong>
+                  <span class="text-slate-300">Offerte chiare e competitive, senza sorprese in bolletta.</span>
+                </div>
               </div>
-              <div class="bg-[#68a947] p-4 mt-3">
-                <div class="text-[11px] font-bold uppercase tracking-[0.14em] text-white/95">Risparmio Potenziale</div>
-                <div class="flex items-baseline justify-between mt-1">
-                  <span id="resRisparmioMese" class="text-xl font-extrabold">€ 18,00 / mese</span>
-                  <span id="resRisparmioAnno" class="text-xs font-bold">€ 216 / anno</span>
+              <div class="flex items-start gap-3.5">
+                <span class="w-6 h-6 rounded-md bg-[#f59e0b] text-[#0a2540] flex items-center justify-center text-xs font-extrabold shrink-0 mt-0.5">02</span>
+                <div>
+                  <strong class="block text-white">Referente Dedicato</strong>
+                  <span class="text-slate-300">Supporto rapido per volture, subentri, nuove attivazioni e verifiche.</span>
+                </div>
+              </div>
+              <div class="flex items-start gap-3.5">
+                <span class="w-6 h-6 rounded-md bg-[#f59e0b] text-[#0a2540] flex items-center justify-center text-xs font-extrabold shrink-0 mt-0.5">03</span>
+                <div>
+                  <strong class="block text-white">Tutela & Conformità ARERA</strong>
+                  <span class="text-slate-300">Documentazione completa su standard di qualità, reclami e conciliazione.</span>
                 </div>
               </div>
             </div>
@@ -219,112 +179,252 @@
     </div>
   </section>
 
-  <!-- BOX PORTALE OFFERTE ARERA -->
-  <section class="py-12 bg-white border-t border-slate-100">
-    <div class="max-w-4xl mx-auto px-6">
-      <div class="flex flex-col sm:flex-row items-center justify-between gap-6">
-        <div class="shrink-0">
-          <div class="flex items-center gap-2">
-            <span class="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#5b216a]">portale offerte</span>
-            <span class="text-3xl sm:text-4xl font-extrabold tracking-tighter text-[#5b216a]">PO</span>
+  <!-- AZIENDA & SERVIZI -->
+  <section id="azienda" class="py-16 bg-[#f8fafc] border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid md:grid-cols-12 gap-8 items-stretch">
+        <!-- Blocco Azienda Blu Profondo -->
+        <div class="md:col-span-5 bg-[#0a2540] text-white p-8 sm:p-10 rounded-2xl border-t-4 border-t-[#f59e0b] shadow-md flex flex-col justify-between">
+          <div>
+            <span class="inline-block text-[11px] font-bold uppercase tracking-widest text-[#f59e0b] mb-2">Azienda</span>
+            <h2 class="text-2xl font-extrabold mb-4">Rete Solare srl</h2>
+            <p class="text-sm text-slate-200 leading-relaxed mb-6">
+              Forniamo energia elettrica e gas con un approccio chiaro, diretto e orientato all’affidabilità. Accompagniamo famiglie e imprese nella scelta della soluzione più adatta ai propri consumi reali.
+            </p>
           </div>
-          <span class="block text-[10px] font-bold tracking-[0.22em] text-[#5b216a] uppercase -mt-1">LUCE E GAS</span>
+          <div class="pt-4 border-t border-white/15 flex items-center justify-between text-xs uppercase tracking-wider font-bold text-[#fbbf24]">
+            <span>Chiarezza · Affidabilità · Presenza</span>
+          </div>
         </div>
 
-        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed max-w-md text-center sm:text-left">
-          Nasce il Portale Offerte, realizzato e gestito da Acquirente Unico, come disposto dall’ARERA, per confrontare tutte le offerte disponibili sul mercato.
-        </p>
+        <!-- Blocco Servizi Bianco Puro -->
+        <div id="servizi" class="md:col-span-7 bg-white border border-slate-200 p-8 sm:p-10 rounded-2xl shadow-2xs flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <h3 class="text-lg font-extrabold text-[#0a2540] uppercase tracking-wider flex items-center gap-2.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-[#f59e0b]"></span>
+                Servizi
+              </h3>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Luce & Gas</span>
+            </div>
 
-        <a href="https://www.ilportaleofferte.it/portaleOfferte/" target="_blank" rel="noopener noreferrer" class="bg-[#2c73ad] hover:bg-[#215b8b] text-white text-[11px] font-bold uppercase tracking-[0.14em] px-5 py-2.5 shrink-0 transition">
-          VAI AL PORTALE
-        </a>
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div class="p-4 rounded-xl bg-[#f8fafc] border border-slate-200/80">
+                <h4 class="font-bold text-[#0a2540] mb-1.5">Fornitura Energia Elettrica & Gas</h4>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Soluzioni chiare e competitive per casa, condomini e partite IVA, senza sorprese.
+                </p>
+              </div>
+              <div class="p-4 rounded-xl bg-[#f8fafc] border border-slate-200/80">
+                <h4 class="font-bold text-[#0a2540] mb-1.5">Analisi Gratuita Bolletta</h4>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Lettura trasparente delle componenti di spesa per valutare margini di ottimizzazione.
+                </p>
+              </div>
+              <div class="p-4 rounded-xl bg-[#f8fafc] border border-slate-200/80">
+                <h4 class="font-bold text-[#0a2540] mb-1.5">Volture, Subentri e Allacci</h4>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Gestione completa delle pratiche su POD e PDR senza interruzioni di fornitura.
+                </p>
+              </div>
+              <div class="p-4 rounded-xl bg-[#f8fafc] border border-slate-200/80">
+                <h4 class="font-bold text-[#0a2540] mb-1.5">Consulenza Dedicata</h4>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Un referente diretto per chiarimenti su fatture, letture e adempimenti normativi.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Box Portale Offerte ARERA -->
+          <div class="mt-6 pt-5 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <p class="text-xs text-slate-600 leading-relaxed max-w-lg">
+              <strong class="text-[#0a2540]">Portale Offerte ARERA:</strong> realizzato e gestito da Acquirente Unico per confrontare tutte le offerte disponibili sul mercato.
+            </p>
+            <a href="https://www.ilportaleofferte.it/portaleOfferte/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-[#0a2540] hover:bg-[#10375c] text-[#f59e0b] text-xs font-extrabold uppercase tracking-wider shrink-0 transition">
+              Vai al Portale →
+            </a>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- SEZIONE INFO -->
-  <section id="info" class="py-14 bg-white border-t border-slate-100">
+  <!-- SIMULATORE INTERATTIVO -->
+  <section id="simulatore" class="py-16 bg-white border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-[#d97706]">Strumento di Stima</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0a2540] mt-1">Simulatore Spesa & Risparmio</h2>
+        </div>
+        <p class="text-xs sm:text-sm text-slate-600 max-w-md">
+          Inserisci la tua spesa mensile attuale e i consumi stimati per calcolare una proiezione orientativa.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+        <div class="lg:col-span-7 bg-[#f8fafc] rounded-2xl p-6 sm:p-8 border border-slate-200 space-y-6">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="simProfilo" class="block text-xs font-bold uppercase tracking-wider text-[#0a2540] mb-2">Tipologia Utenza</label>
+              <select id="simProfilo" class="w-full border border-slate-300 rounded-xl px-4 py-2.5 text-sm bg-white text-[#0a2540] focus:border-[#0a2540] focus:outline-none">
+                <option value="domestico">Domestico (Casa)</option>
+                <option value="business">Business (Azienda / P.IVA)</option>
+              </select>
+            </div>
+            <div>
+              <label for="simSpesa" class="block text-xs font-bold uppercase tracking-wider text-[#0a2540] mb-2">Spesa Mensile Attuale (€)</label>
+              <input id="simSpesa" type="number" min="20" max="15000" step="5" value="130" class="w-full border border-slate-300 rounded-xl px-4 py-2.5 text-sm bg-white text-[#0a2540] focus:border-[#0a2540] focus:outline-none" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-6">
+            <div>
+              <div class="flex justify-between text-xs font-bold uppercase tracking-wider text-[#0a2540] mb-2">
+                <label for="simKwh">Luce / mese</label>
+                <span id="simKwhVal" class="text-[#d97706]">240 kWh</span>
+              </div>
+              <input id="simKwh" type="range" min="0" max="2000" step="10" value="240" class="w-full accent-[#f59e0b] cursor-pointer" />
+            </div>
+            <div>
+              <div class="flex justify-between text-xs font-bold uppercase tracking-wider text-[#0a2540] mb-2">
+                <label for="simSmc">Gas / mese</label>
+                <span id="simSmcVal" class="text-[#0a2540]">70 Smc</span>
+              </div>
+              <input id="simSmc" type="range" min="0" max="1000" step="5" value="70" class="w-full accent-[#0a2540] cursor-pointer" />
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-slate-200 flex flex-wrap items-center justify-between gap-4">
+            <span class="text-xs text-slate-500">* Simulazione indicativa, non costituisce offerta contrattuale vincolante.</span>
+            <button type="button" onclick="inviaSimulazione()" class="text-xs font-extrabold uppercase tracking-wider px-5 py-2.5 rounded-lg bg-[#0a2540] hover:bg-[#10375c] text-[#f59e0b] transition">
+              Invia questi dati al consulente →
+            </button>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 bg-[#0a2540] text-white rounded-2xl p-6 sm:p-8 shadow-md border-t-4 border-t-[#f59e0b] flex flex-col justify-between">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-widest text-[#f59e0b]">Proiezione Orientativa</span>
+            <h3 class="text-xl font-extrabold mt-1 mb-6">Stima Mensile & Annua</h3>
+
+            <div class="space-y-4">
+              <div class="flex items-center justify-between py-2.5 border-b border-white/15">
+                <span class="text-xs sm:text-sm text-slate-300">Spesa attuale stimata / mese</span>
+                <span id="outAttuale" class="text-base font-bold">€ 130,00</span>
+              </div>
+              <div class="flex items-center justify-between py-2.5 border-b border-white/15">
+                <span class="text-xs sm:text-sm text-[#fbbf24] font-semibold">Stima con Rete Solare / mese</span>
+                <span id="outNuova" class="text-lg font-extrabold text-[#fbbf24]">€ 110,50</span>
+              </div>
+              <div class="bg-[#f59e0b] text-[#0a2540] rounded-xl p-4 mt-4">
+                <div class="text-[11px] font-extrabold uppercase tracking-widest text-[#0a2540]/80">Risparmio Potenziale Stimato</div>
+                <div class="flex items-baseline justify-between mt-1">
+                  <span id="outRisparmioMese" class="text-2xl font-extrabold">€ 19,50 / mese</span>
+                  <span id="outRisparmioAnno" class="text-sm font-extrabold">€ 234 / anno</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INFO UTILI & TRASPARENZA ARERA -->
+  <section id="info" class="py-16 bg-[#f8fafc] border-b border-slate-200/80">
     <div class="max-w-5xl mx-auto px-6">
-      <h2 class="text-center text-2xl font-bold text-[#68a947] uppercase tracking-widest mb-12">
-        INFO
-      </h2>
+      <div class="text-center mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-[#d97706]">Trasparenza e Tutela</span>
+        <h2 class="text-2xl font-extrabold text-[#0a2540] uppercase tracking-widest mt-1">
+          INFO UTILI
+        </h2>
+      </div>
 
       <div class="grid md:grid-cols-12 gap-10 items-start">
         <div class="md:col-span-4 flex flex-col items-center justify-center pt-2 text-center">
-          <div class="w-16 h-16 rounded-xl bg-gradient-to-br from-[#2c73ad] via-[#34989b] to-[#68a947] text-white font-extrabold text-xl tracking-tight flex items-center justify-center shadow-xs mb-3">
-            RS
+          <div class="w-20 h-20 rounded-2xl bg-[#0a2540] flex items-center justify-center shadow-md mb-3">
+            <svg class="w-11 h-11" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M13 28C13 21.9249 17.9249 17 24 17C30.0751 17 35 21.9249 35 28H13Z" fill="#f59e0b"/>
+              <rect x="10" y="31" width="28" height="2.6" rx="1.3" fill="#ffffff"/>
+              <rect x="15" y="36" width="18" height="2.6" rx="1.3" fill="#f59e0b"/>
+              <circle cx="24" cy="11.5" r="2" fill="#f59e0b"/>
+            </svg>
           </div>
-          <span class="text-xs font-extrabold uppercase tracking-[0.14em] text-[#355c7d]">ReteSolare · Tutela</span>
+          <span class="text-xs font-extrabold uppercase tracking-widest text-[#0a2540]">Tutela del Cliente</span>
+          <span class="text-[11px] text-slate-500 mt-1">Informative normate ARERA</span>
         </div>
 
-        <div class="md:col-span-8 space-y-1.5" id="accordionContainer">
-          <div class="overflow-hidden">
-            <button type="button" onclick="toggleAccordion(this)" class="w-full bg-[#68a947] hover:bg-[#5b983d] text-white px-4 py-2.5 text-left text-[11px] font-bold tracking-wider uppercase flex items-center gap-3 transition">
-              <span class="text-sm font-bold leading-none symbol">+</span>
-              <span>RECLAMI</span>
+        <div class="md:col-span-8 space-y-2.5" id="accordionContainer">
+          <div class="border border-slate-200 rounded-xl overflow-hidden bg-white">
+            <button type="button" onclick="toggleAccordion(this)" class="w-full bg-[#0a2540] hover:bg-[#10375c] text-white px-5 py-3.5 text-left text-xs font-bold tracking-wider uppercase flex items-center gap-3 transition">
+              <span class="text-base font-extrabold leading-none text-[#f59e0b] symbol">+</span>
+              <span>RECLAMI E PRESCRIZIONE BIENNALE</span>
             </button>
-            <div class="hidden px-4 py-3.5 bg-slate-50 border border-t-0 border-slate-200 text-xs text-slate-600 leading-relaxed">
-              Per presentare un reclamo scritto o una richiesta di informazioni, puoi contattare il servizio clienti tramite email o modulo dedicato, indicando nome e cognome, indirizzo di fornitura, codice POD o Numero Cliente, recapito per la risposta e descrizione del reclamo.
+            <div class="hidden px-5 py-4 bg-white text-xs sm:text-sm text-slate-600 leading-relaxed space-y-2">
+              <p>Per inviare un reclamo scritto o una richiesta di rettifica di fatturazione, indica nome e cognome, indirizzo della fornitura, codice POD/PDR o Numero Cliente, recapito per la risposta e descrizione della segnalazione.</p>
+              <p>In conformità alle disposizioni ARERA, per clienti domestici e microimprese si applica la prescrizione biennale sui corrispettivi relativi a consumi risalenti a oltre due anni, salvo i casi previsti dalla normativa.</p>
             </div>
           </div>
 
-          <div class="overflow-hidden">
-            <button type="button" onclick="toggleAccordion(this)" class="w-full bg-[#68a947] hover:bg-[#5b983d] text-white px-4 py-2.5 text-left text-[11px] font-bold tracking-wider uppercase flex items-center gap-3 transition">
-              <span class="text-sm font-bold leading-none symbol">+</span>
+          <div class="border border-slate-200 rounded-xl overflow-hidden bg-white">
+            <button type="button" onclick="toggleAccordion(this)" class="w-full bg-[#0a2540] hover:bg-[#10375c] text-white px-5 py-3.5 text-left text-xs font-bold tracking-wider uppercase flex items-center gap-3 transition">
+              <span class="text-base font-extrabold leading-none text-[#f59e0b] symbol">+</span>
               <span>STANDARD DI QUALITÀ COMMERCIALE</span>
             </button>
-            <div class="hidden px-4 py-3.5 bg-slate-50 border border-t-0 border-slate-200 text-xs text-slate-600 leading-relaxed">
-              Rispetto dei livelli specifici e generali di qualità commerciale stabiliti dall’ARERA (TIQV), con indennizzi automatici nei casi e nei termini previsti dalla regolazione.
+            <div class="hidden px-5 py-4 bg-white text-xs sm:text-sm text-slate-600 leading-relaxed">
+              Rete Solare rispetta gli standard specifici e generali di qualità commerciale definiti dall’ARERA (TIQV), con indennizzi automatici nei casi e nei termini stabiliti dalla regolazione.
             </div>
           </div>
 
-          <div class="overflow-hidden">
-            <button type="button" onclick="toggleAccordion(this)" class="w-full bg-[#68a947] hover:bg-[#5b983d] text-white px-4 py-2.5 text-left text-[11px] font-bold tracking-wider uppercase flex items-center gap-3 transition">
-              <span class="text-sm font-bold leading-none symbol">+</span>
+          <div class="border border-slate-200 rounded-xl overflow-hidden bg-white">
+            <button type="button" onclick="toggleAccordion(this)" class="w-full bg-[#0a2540] hover:bg-[#10375c] text-white px-5 py-3.5 text-left text-xs font-bold tracking-wider uppercase flex items-center gap-3 transition">
+              <span class="text-base font-extrabold leading-none text-[#f59e0b] symbol">+</span>
               <span>CONCILIAZIONE E RISOLUZIONE DELLE CONTROVERSIE</span>
             </button>
-            <div class="hidden px-4 py-3.5 bg-slate-50 border border-t-0 border-slate-200 text-xs text-slate-600 leading-relaxed">
-              In caso di mancata risposta o risposta insoddisfacente a un reclamo scritto, è possibile attivare la procedura gratuita presso il Servizio Conciliazione ARERA.
+            <div class="hidden px-5 py-4 bg-white text-xs sm:text-sm text-slate-600 leading-relaxed">
+              Dopo l’invio di un reclamo scritto, in caso di risposta non soddisfacente o decorsi i termini previsti, è possibile attivare la procedura gratuita presso il Servizio Conciliazione ARERA.
             </div>
           </div>
 
-          <div class="overflow-hidden">
-            <button type="button" onclick="toggleAccordion(this)" class="w-full bg-[#68a947] hover:bg-[#5b983d] text-white px-4 py-2.5 text-left text-[11px] font-bold tracking-wider uppercase flex items-center gap-3 transition">
-              <span class="text-sm font-bold leading-none symbol">+</span>
+          <div class="border border-slate-200 rounded-xl overflow-hidden bg-white">
+            <button type="button" onclick="toggleAccordion(this)" class="w-full bg-[#0a2540] hover:bg-[#10375c] text-white px-5 py-3.5 text-left text-xs font-bold tracking-wider uppercase flex items-center gap-3 transition">
+              <span class="text-base font-extrabold leading-none text-[#f59e0b] symbol">+</span>
               <span>MIX ENERGETICO</span>
             </button>
-            <div class="hidden px-4 py-3.5 bg-slate-50 border border-t-0 border-slate-200 text-xs text-slate-600 leading-relaxed">
-              Informazioni sulla composizione del mix medio nazionale delle fonti primarie utilizzate per la produzione dell’energia elettrica secondo i dati pubblicati dal GSE.
+            <div class="hidden px-5 py-4 bg-white text-xs sm:text-sm text-slate-600 leading-relaxed">
+              Informativa sulla composizione del mix energetico medio nazionale delle fonti primarie utilizzate per la produzione di energia elettrica secondo i dati pubblicati dal GSE.
             </div>
           </div>
 
-          <div class="overflow-hidden">
-            <button type="button" onclick="toggleAccordion(this)" class="w-full bg-[#68a947] hover:bg-[#5b983d] text-white px-4 py-2.5 text-left text-[11px] font-bold tracking-wider uppercase flex items-center gap-3 transition">
-              <span class="text-sm font-bold leading-none symbol">+</span>
+          <div class="border border-slate-200 rounded-xl overflow-hidden bg-white">
+            <button type="button" onclick="toggleAccordion(this)" class="w-full bg-[#0a2540] hover:bg-[#10375c] text-white px-5 py-3.5 text-left text-xs font-bold tracking-wider uppercase flex items-center gap-3 transition">
+              <span class="text-base font-extrabold leading-none text-[#f59e0b] symbol">+</span>
               <span>GLOSSARIO ENERGIA</span>
             </button>
-            <div class="hidden px-4 py-3.5 bg-slate-50 border border-t-0 border-slate-200 text-xs text-slate-600 leading-relaxed">
-              Guida per comprendere facilmente i termini della bolletta elettrica (POD, spesa per la materia energia, trasporto e gestione contatore, oneri di sistema).
+            <div class="hidden px-5 py-4 bg-white text-xs sm:text-sm text-slate-600 leading-relaxed">
+              Guida ufficiale ARERA per leggere con semplicità le voci della bolletta luce e gas (POD, PDR, spesa per la materia energia, trasporto e gestione contatore, oneri di sistema).
             </div>
           </div>
 
-          <div class="overflow-hidden">
-            <button type="button" onclick="toggleAccordion(this)" class="w-full bg-[#68a947] hover:bg-[#5b983d] text-white px-4 py-2.5 text-left text-[11px] font-bold tracking-wider uppercase flex items-center gap-3 transition">
-              <span class="text-sm font-bold leading-none symbol">+</span>
+          <div class="border border-slate-200 rounded-xl overflow-hidden bg-white">
+            <button type="button" onclick="toggleAccordion(this)" class="w-full bg-[#0a2540] hover:bg-[#10375c] text-white px-5 py-3.5 text-left text-xs font-bold tracking-wider uppercase flex items-center gap-3 transition">
+              <span class="text-base font-extrabold leading-none text-[#f59e0b] symbol">+</span>
               <span>IMPOSTE E CONSUMI</span>
             </button>
-            <div class="hidden px-4 py-3.5 bg-slate-50 border border-t-0 border-slate-200 text-xs text-slate-600 leading-relaxed">
-              Dettaglio delle aliquote fiscali e consultazione dei dati di consumo tramite Distributore, Sistema Informativo Integrato e Portale Consumi.
+            <div class="hidden px-5 py-4 bg-white text-xs sm:text-sm text-slate-600 leading-relaxed">
+              Dettaglio delle aliquote fiscali applicate in bolletta e accesso ai dati storici di consumo tramite Distributore, Sistema Informativo Integrato e Portale Consumi.
             </div>
           </div>
 
-          <div class="overflow-hidden">
-            <button type="button" onclick="toggleAccordion(this)" class="w-full bg-[#68a947] hover:bg-[#5b983d] text-white px-4 py-2.5 text-left text-[11px] font-bold tracking-wider uppercase flex items-center gap-3 transition">
-              <span class="text-sm font-bold leading-none symbol">+</span>
+          <div class="border border-slate-200 rounded-xl overflow-hidden bg-white">
+            <button type="button" onclick="toggleAccordion(this)" class="w-full bg-[#0a2540] hover:bg-[#10375c] text-white px-5 py-3.5 text-left text-xs font-bold tracking-wider uppercase flex items-center gap-3 transition">
+              <span class="text-base font-extrabold leading-none text-[#f59e0b] symbol">+</span>
               <span>DATI CATASTALI</span>
             </button>
-            <div class="hidden px-4 py-3.5 bg-slate-50 border border-t-0 border-slate-200 text-xs text-slate-600 leading-relaxed">
-              Comunicazione dei dati catastali identificativi dell’immobile in cui è attiva la fornitura secondo quanto previsto dalla normativa vigente.
+            <div class="hidden px-5 py-4 bg-white text-xs sm:text-sm text-slate-600 leading-relaxed">
+              Comunicazione dei dati catastali identificativi dell’immobile presso cui è attiva la fornitura secondo quanto previsto dalla normativa vigente.
             </div>
           </div>
         </div>
@@ -333,59 +433,63 @@
   </section>
 
   <!-- CONTATTI -->
-  <section id="contatti" class="py-14 bg-slate-50/60 border-t border-slate-100">
+  <section id="contatti" class="py-16 bg-white">
     <div class="max-w-4xl mx-auto px-6">
-      <div class="text-center mb-8">
-        <span class="text-xs font-bold uppercase tracking-[0.14em] text-[#2c73ad]">Assistenza & Informazioni</span>
-        <h2 class="text-2xl font-bold text-[#162b44] uppercase tracking-wider mt-1">Contatti</h2>
+      <div class="text-center mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-[#d97706]">Consulenza & Assistenza</span>
+        <h2 class="text-2xl font-extrabold text-[#0a2540] uppercase tracking-wider mt-1">Contatti</h2>
+        <p class="text-sm text-slate-600 mt-2">Compila il modulo per richiedere informazioni, assistenza o un’analisi gratuita delle tue forniture.</p>
       </div>
 
-      <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="bg-white p-6 sm:p-8 border border-slate-200 space-y-4">
+      <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="bg-[#f8fafc] p-8 rounded-2xl border border-slate-200 border-t-4 border-t-[#f59e0b] shadow-2xs space-y-5">
         <input type="hidden" name="access_key" value="INSERISCI-LA-TUA-CHIAVE-QUI" />
         <input type="hidden" name="subject" value="Nuovo contatto dal sito Rete Solare" />
 
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="grid sm:grid-cols-2 gap-5">
           <div>
-            <label class="block text-xs font-bold uppercase tracking-wider text-[#2c73ad] mb-1">Nome e Cognome *</label>
-            <input type="text" name="name" required placeholder="Mario Rossi" class="w-full border border-slate-300 px-3.5 py-2 text-sm focus:border-[#2c73ad] focus:outline-none" />
+            <label class="block text-xs font-bold uppercase tracking-wider text-[#0a2540] mb-1.5">Nome e Cognome *</label>
+            <input type="text" name="name" required placeholder="Mario Rossi" class="w-full border border-slate-300 rounded-xl px-4 py-2.5 text-sm bg-white text-[#0a2540] focus:border-[#0a2540] focus:outline-none" />
           </div>
           <div>
-            <label class="block text-xs font-bold uppercase tracking-wider text-[#2c73ad] mb-1">Telefono *</label>
-            <input type="tel" name="phone" required placeholder="+39 000 0000000" class="w-full border border-slate-300 px-3.5 py-2 text-sm focus:border-[#2c73ad] focus:outline-none" />
+            <label class="block text-xs font-bold uppercase tracking-wider text-[#0a2540] mb-1.5">Telefono *</label>
+            <input type="tel" name="phone" required placeholder="+39 000 0000000" class="w-full border border-slate-300 rounded-xl px-4 py-2.5 text-sm bg-white text-[#0a2540] focus:border-[#0a2540] focus:outline-none" />
           </div>
         </div>
 
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="grid sm:grid-cols-2 gap-5">
           <div>
-            <label class="block text-xs font-bold uppercase tracking-wider text-[#2c73ad] mb-1">Email *</label>
-            <input type="email" name="email" required placeholder="nome@esempio.it" class="w-full border border-slate-300 px-3.5 py-2 text-sm focus:border-[#2c73ad] focus:outline-none" />
+            <label class="block text-xs font-bold uppercase tracking-wider text-[#0a2540] mb-1.5">Email *</label>
+            <input type="email" name="email" required placeholder="nome@esempio.it" class="w-full border border-slate-300 rounded-xl px-4 py-2.5 text-sm bg-white text-[#0a2540] focus:border-[#0a2540] focus:outline-none" />
           </div>
           <div>
-            <label class="block text-xs font-bold uppercase tracking-wider text-[#2c73ad] mb-1">Oggetto</label>
-            <input id="formOggetto" type="text" name="oggetto" placeholder="Richiesta informazioni / verifica bolletta" class="w-full border border-slate-300 px-3.5 py-2 text-sm focus:border-[#2c73ad] focus:outline-none" />
+            <label class="block text-xs font-bold uppercase tracking-wider text-[#0a2540] mb-1.5">Oggetto</label>
+            <input id="formOggetto" type="text" name="oggetto" placeholder="Es. Analisi bolletta, Voltura, Informazioni..." class="w-full border border-slate-300 rounded-xl px-4 py-2.5 text-sm bg-white text-[#0a2540] focus:border-[#0a2540] focus:outline-none" />
           </div>
         </div>
 
         <div>
-          <label class="block text-xs font-bold uppercase tracking-wider text-[#2c73ad] mb-1">Messaggio</label>
-          <textarea id="formMessaggio" name="message" rows="3" placeholder="Scrivi qui la tua richiesta..." class="w-full border border-slate-300 px-3.5 py-2 text-sm focus:border-[#2c73ad] focus:outline-none"></textarea>
+          <label class="block text-xs font-bold uppercase tracking-wider text-[#0a2540] mb-1.5">Messaggio</label>
+          <textarea id="formMessaggio" name="message" rows="3" placeholder="Scrivi qui la tua richiesta..." class="w-full border border-slate-300 rounded-xl px-4 py-2.5 text-sm bg-white text-[#0a2540] focus:border-[#0a2540] focus:outline-none"></textarea>
         </div>
 
-        <div id="formFeedback" class="hidden p-3 text-xs font-semibold"></div>
+        <div id="formFeedback" class="hidden rounded-xl p-3.5 text-xs font-semibold"></div>
 
-        <button type="submit" class="bg-[#2c73ad] hover:bg-[#215b8b] text-white text-[11px] font-bold uppercase tracking-[0.14em] px-7 py-2.5 transition">
-          INVIA RICHIESTA
+        <button type="submit" class="bg-[#0a2540] hover:bg-[#10375c] text-[#f59e0b] text-xs font-extrabold uppercase tracking-[0.14em] px-8 py-3.5 rounded-xl transition">
+          Invia Richiesta
         </button>
       </form>
     </div>
   </section>
 
-  <!-- FOOTER VERDE + BARRA BLU FINALE -->
+  <!-- FOOTER BLU PROFONDO & ORO -->
   <footer>
-    <div class="bg-[#68a947] text-white py-14">
+    <div class="bg-[#0a2540] text-white py-14 border-t-4 border-[#f59e0b]">
       <div class="max-w-5xl mx-auto px-6">
-        <h3 class="text-base font-bold mb-6">Rete Solare srl</h3>
-        <div class="space-y-4 text-xs leading-relaxed text-white/95">
+        <div class="flex items-center gap-3 mb-6">
+          <span class="w-3 h-3 rounded-full bg-[#f59e0b]"></span>
+          <h3 class="text-lg font-extrabold tracking-wide uppercase">Rete Solare srl</h3>
+        </div>
+        <div class="space-y-4 text-xs sm:text-sm text-slate-300 leading-relaxed">
           <div>
             <p>Inserisci qui il tuo indirizzo, CAP Città (PR)</p>
             <p>P.IVA 00000000000</p>
@@ -393,21 +497,21 @@
           <div class="pt-2">
             <p>Lunedì - Venerdì 9:00 - 18:00</p>
             <p>info@retesolare.it</p>
-            <p>Numero verde 800 000 000</p>
+            <p>Numero Verde: 800 000 000</p>
           </div>
         </div>
       </div>
     </div>
 
-    <div class="bg-[#2c73ad] text-white py-4">
-      <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px]">
-        <p>Copyright © 2026 Rete Solare</p>
-        <div class="flex items-center gap-2">
-          <a href="#contatti" aria-label="Instagram" class="w-5 h-5 rounded-[2px] bg-[#3b82bd] text-white flex items-center justify-center hover:opacity-90 transition">
-            <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+    <div class="bg-[#071b30] text-slate-300 py-5 border-t border-white/10">
+      <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+        <p>Copyright © 2026 <span class="text-[#f59e0b] font-semibold">Rete Solare</span></p>
+        <div class="flex items-center gap-2.5">
+          <a href="#contatti" aria-label="Instagram" class="w-6 h-6 rounded bg-white/10 hover:bg-[#f59e0b] hover:text-[#0a2540] text-white flex items-center justify-center transition">
+            <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
           </a>
-          <a href="#contatti" aria-label="LinkedIn" class="w-5 h-5 rounded-[2px] bg-[#3b82bd] text-white flex items-center justify-center hover:opacity-90 transition">
-            <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+          <a href="#contatti" aria-label="LinkedIn" class="w-6 h-6 rounded bg-white/10 hover:bg-[#f59e0b] hover:text-[#0a2540] text-white flex items-center justify-center transition">
+            <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
           </a>
         </div>
       </div>
@@ -428,9 +532,10 @@
       symbol.textContent = isHidden ? '−' : '+';
     }
 
-    const simTipo = document.getElementById('simTipo');
+    const simProfilo = document.getElementById('simProfilo');
     const simSpesa = document.getElementById('simSpesa');
     const simKwh = document.getElementById('simKwh');
+    const simSmc = document.getElementById('simSmc');
 
     function formatEur(val) {
       return '€ ' + val.toFixed(2).replace('.', ',');
@@ -439,27 +544,38 @@
     function aggiornaSimulatore() {
       const spesa = Math.max(0, parseFloat(simSpesa.value) || 0);
       const kwh = parseInt(simKwh.value, 10) || 0;
-      const tipo = simTipo.value;
-      document.getElementById('simKwhLabel').textContent = kwh + ' kWh';
-      const pct = (tipo === 'business' ? 0.16 : 0.15) + Math.min(0.04, (kwh / 2500) * 0.04);
+      const smc = parseInt(simSmc.value, 10) || 0;
+      const profilo = simProfilo.value;
+
+      document.getElementById('simKwhVal').textContent = kwh + ' kWh';
+      document.getElementById('simSmcVal').textContent = smc + ' Smc';
+
+      const basePct = profilo === 'business' ? 0.16 : 0.15;
+      const volumeBonus = Math.min(0.04, ((kwh / 2000) + (smc / 1000)) * 0.02);
+      const pct = basePct + volumeBonus;
+
       const risparmioMese = spesa * pct;
-      document.getElementById('resAttuale').textContent = formatEur(spesa);
-      document.getElementById('resNuova').textContent = formatEur(Math.max(0, spesa - risparmioMese));
-      document.getElementById('resRisparmioMese').textContent = formatEur(risparmioMese) + ' / mese';
-      document.getElementById('resRisparmioAnno').textContent = '€ ' + Math.round(risparmioMese * 12).toLocaleString('it-IT') + ' / anno';
+      const nuovaMese = Math.max(0, spesa - risparmioMese);
+      const risparmioAnno = Math.round(risparmioMese * 12);
+
+      document.getElementById('outAttuale').textContent = formatEur(spesa);
+      document.getElementById('outNuova').textContent = formatEur(nuovaMese);
+      document.getElementById('outRisparmioMese').textContent = formatEur(risparmioMese) + ' / mese';
+      document.getElementById('outRisparmioAnno').textContent = '€ ' + risparmioAnno.toLocaleString('it-IT') + ' / anno';
     }
 
-    [simTipo, simSpesa, simKwh].forEach(el => {
+    [simProfilo, simSpesa, simKwh, simSmc].forEach(el => {
       el.addEventListener('input', aggiornaSimulatore);
       el.addEventListener('change', aggiornaSimulatore);
     });
     aggiornaSimulatore();
 
     function inviaSimulazione() {
-      document.getElementById('formOggetto').value = 'Simulazione (' + simTipo.value + ', ' + simKwh.value + ' kWh/mese)';
+      const profiloTxt = simProfilo.value === 'business' ? 'Business' : 'Domestico';
+      document.getElementById('formOggetto').value = 'Simulazione (' + profiloTxt + ', ' + simKwh.value + ' kWh, ' + simSmc.value + ' Smc)';
       document.getElementById('formMessaggio').value =
-        'Spesa mensile attuale: € ' + (parseFloat(simSpesa.value) || 0) +
-        ' (' + simKwh.value + ' kWh/mese). Vorrei una verifica da Rete Solare.';
+        'Spesa mensile attuale indicativa: € ' + (parseFloat(simSpesa.value) || 0) +
+        ' (' + simKwh.value + ' kWh/mese, ' + simSmc.value + ' Smc/mese). Vorrei ricevere una verifica da Rete Solare.';
       document.getElementById('contatti').scrollIntoView({ behavior: 'smooth' });
     }
 
@@ -469,7 +585,7 @@
       const accessKey = contactForm.querySelector('input[name="access_key"]').value;
       if (!accessKey || accessKey === 'INSERISCI-LA-TUA-CHIAVE-QUI') {
         e.preventDefault();
-        formFeedback.className = 'p-3 text-xs font-semibold bg-amber-50 text-amber-900 border border-amber-300';
+        formFeedback.className = 'rounded-xl p-3.5 text-xs font-semibold bg-amber-50 text-amber-900 border border-amber-300';
         formFeedback.textContent = 'Inserisci prima la tua chiave access_key di Web3Forms nel codice per inviare realmente il modulo.';
         formFeedback.classList.remove('hidden');
         return;
@@ -479,13 +595,13 @@
         const res = await fetch(contactForm.action, { method: 'POST', body: new FormData(contactForm) });
         const data = await res.json();
         if (data.success) {
-          formFeedback.className = 'p-3 text-xs font-semibold bg-emerald-50 text-emerald-900 border border-emerald-300';
-          formFeedback.textContent = 'Richiesta inviata con successo!';
+          formFeedback.className = 'rounded-xl p-3.5 text-xs font-semibold bg-emerald-50 text-emerald-900 border border-emerald-300';
+          formFeedback.textContent = 'Richiesta inviata con successo! Ti ricontatteremo al più presto.';
           formFeedback.classList.remove('hidden');
           contactForm.reset();
         } else { throw new Error(); }
       } catch {
-        formFeedback.className = 'p-3 text-xs font-semibold bg-red-50 text-red-900 border border-red-300';
+        formFeedback.className = 'rounded-xl p-3.5 text-xs font-semibold bg-red-50 text-red-900 border border-red-300';
         formFeedback.textContent = 'Errore durante l’invio. Riprova più tardi.';
         formFeedback.classList.remove('hidden');
       }
