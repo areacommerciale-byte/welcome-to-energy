@@ -97,7 +97,7 @@
     </div>
   </header>
 
-  <!-- HERO CON FASCIA LIME LATERALE E SFONDO SCURO ENERGIA --><!-- HERO CON FASCIA LIME LATERALE E SFONDO SCURO ENERGIA -->
+ <!-- HERO CON FASCIA LIME LATERALE E SFONDO SCURO ENERGIA -->
   <section id="home" class="relative overflow-hidden border-b border-slate-200">
     <div class="grid lg:grid-cols-12">
       <!-- Area Principale -->
@@ -127,6 +127,9 @@
             <a href="#servizi" class="inline-block bg-[#b7df2d] hover:bg-[#a3ca1d] text-[#091522] text-xs font-extrabold uppercase tracking-[0.12em] px-7 py-3.5 rounded-md transition">
               Scopri i Servizi
             </a>
+            <a href="#simulatore" class="inline-block bg-[#1479d4] hover:bg-[#1064b0] text-white text-xs font-extrabold uppercase tracking-[0.12em] px-7 py-3.5 rounded-md transition">
+              Simula Bolletta
+            </a>
             <a href="#contatti" class="inline-block border border-white/60 text-white hover:bg-white hover:text-[#091522] text-xs font-bold uppercase tracking-[0.12em] px-7 py-3.5 rounded-md transition">
               Contatti
             </a>
@@ -145,7 +148,7 @@
           <span class="text-[11px] font-extrabold uppercase tracking-widest text-[#091522]/75">Rete Solare energia</span>
           <h2 class="text-xl font-extrabold mt-1 mb-4">Forniture & Supporto Diretto</h2>
           <ul class="space-y-3 text-xs sm:text-sm font-semibold text-[#091522]">
-            <li>• Luce per casa e impresa</li>
+            <li>• Luce e gas per casa e impresa</li>
             <li>• Lettura chiara della bolletta</li>
             <li>• Volture, subentri e attivazioni</li>
             <li>• Tutela e informativa ARERA</li>
@@ -172,11 +175,11 @@
             <span class="inline-block text-[11px] font-bold uppercase tracking-widest text-[#b7df2d] mb-2">Azienda</span>
             <h2 class="text-2xl font-extrabold mb-4">Rete Solare energia</h2>
             <p class="text-sm text-slate-200 leading-relaxed mb-6">
-              Offriamo fornitura di energia elettrica con un approccio diretto, chiaro e affidabile. Seguiamo ogni cliente passo dopo passo, dalla scelta della tariffa alla gestione quotidiana delle utenze.
+              Offriamo fornitura di energia elettrica e gas con un approccio diretto, chiaro e affidabile. Seguiamo ogni cliente passo dopo passo, dalla scelta della tariffa alla gestione quotidiana delle utenze.
             </p>
           </div>
           <div class="pt-4 border-t border-white/15 text-xs uppercase tracking-wider font-bold text-[#6ee048]">
-            <span>Consulenza · Trasparenza · Continuità</span>
+            <span>Trasparenza · Vicinanza · Continuità</span>
           </div>
         </div>
 
@@ -207,7 +210,7 @@
               <div class="p-4 rounded-lg bg-[#f7f8f6] border border-slate-200/90">
                 <h4 class="font-bold text-[#091522] mb-1.5">Volture e Subentri</h4>
                 <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                  Gestione completa delle pratiche con aggiornamenti chiari.
+                  Gestione completa delle pratiche su POD e PDR con aggiornamenti chiari.
                 </p>
               </div>
               <div class="p-4 rounded-lg bg-[#f7f8f6] border border-slate-200/90">
@@ -234,6 +237,87 @@
     </div>
   </section>
 
+  <!-- SIMULATORE INTERATTIVO -->
+  <section id="simulatore" class="py-16 bg-white border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-[#1479d4]">Strumento di Stima</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#091522] mt-1">Simulatore Spesa & Risparmio</h2>
+        </div>
+        <p class="text-xs sm:text-sm text-slate-600 max-w-md">
+          Inserisci spesa attuale e consumi stimati per ottenere una proiezione orientativa.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+        <div class="lg:col-span-7 bg-[#f7f8f6] rounded-xl p-6 sm:p-8 border border-slate-200 space-y-6">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="simProfilo" class="block text-xs font-bold uppercase tracking-wider text-[#091522] mb-2">Tipologia Utenza</label>
+              <select id="simProfilo" class="w-full border border-slate-300 rounded-lg px-4 py-2.5 text-sm bg-white text-[#091522] focus:border-[#1479d4] focus:outline-none">
+                <option value="domestico">Domestico (Casa)</option>
+                <option value="business">Business (Azienda / P.IVA)</option>
+              </select>
+            </div>
+            <div>
+              <label for="simSpesa" class="block text-xs font-bold uppercase tracking-wider text-[#091522] mb-2">Spesa Mensile Attuale (€)</label>
+              <input id="simSpesa" type="number" min="20" max="15000" step="5" value="130" class="w-full border border-slate-300 rounded-lg px-4 py-2.5 text-sm bg-white text-[#091522] focus:border-[#1479d4] focus:outline-none" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-6">
+            <div>
+              <div class="flex justify-between text-xs font-bold uppercase tracking-wider text-[#091522] mb-2">
+                <label for="simKwh">Luce / mese</label>
+                <span id="simKwhVal" class="text-[#1479d4]">240 kWh</span>
+              </div>
+              <input id="simKwh" type="range" min="0" max="2000" step="10" value="240" class="w-full accent-[#1479d4] cursor-pointer" />
+            </div>
+            <div>
+              <div class="flex justify-between text-xs font-bold uppercase tracking-wider text-[#091522] mb-2">
+                <label for="simSmc">Gas / mese</label>
+                <span id="simSmcVal" class="text-[#091522]">70 Smc</span>
+              </div>
+              <input id="simSmc" type="range" min="0" max="1000" step="5" value="70" class="w-full accent-[#6ee048] cursor-pointer" />
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-slate-200 flex flex-wrap items-center justify-between gap-4">
+            <span class="text-xs text-slate-500">* Stima orientativa a scopo indicativo.</span>
+            <button type="button" onclick="inviaSimulazione()" class="text-xs font-extrabold uppercase tracking-wider px-5 py-2.5 rounded-md bg-[#091522] hover:bg-[#133952] text-white transition">
+              Invia dati al modulo contatti →
+            </button>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 bg-[#091522] text-white rounded-xl p-6 sm:p-8 border-t-4 border-t-[#1479d4] flex flex-col justify-between">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-widest text-[#6ee048]">Proiezione Orientativa</span>
+            <h3 class="text-xl font-extrabold mt-1 mb-6">Stima Mensile & Annua</h3>
+
+            <div class="space-y-4">
+              <div class="flex items-center justify-between py-2.5 border-b border-white/15">
+                <span class="text-xs sm:text-sm text-slate-300">Spesa attuale / mese</span>
+                <span id="outAttuale" class="text-base font-bold">€ 130,00</span>
+              </div>
+              <div class="flex items-center justify-between py-2.5 border-b border-white/15">
+                <span class="text-xs sm:text-sm text-[#28b8c9] font-semibold">Stima mensile</span>
+                <span id="outNuova" class="text-lg font-extrabold text-[#28b8c9]">€ 110,50</span>
+              </div>
+              <div class="bg-[#b7df2d] text-[#091522] rounded-lg p-4 mt-4">
+                <div class="text-[11px] font-extrabold uppercase tracking-widest text-[#091522]/75">Risparmio Potenziale Stimato</div>
+                <div class="flex items-baseline justify-between mt-1">
+                  <span id="outRisparmioMese" class="text-2xl font-extrabold">€ 19,50 / mese</span>
+                  <span id="outRisparmioAnno" class="text-sm font-extrabold">€ 234 / anno</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- INFO UTILI -->
   <section id="info" class="py-16 bg-[#f7f8f6] border-b border-slate-200">
