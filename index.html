@@ -109,40 +109,18 @@
 
     <!-- COLONNA SINISTRA / CENTRALE (9/12) -->
     <div class="lg:col-span-9 relative">
-      <!-- Pala eolica sfumata con pale arancioni -->
-      <svg class="hidden md:block absolute right-4 top-20 w-80 h-[36rem] opacity-40 pointer-events-none z-0" viewBox="0 0 240 520" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <!-- Pala eolica sfumata scura/verde -->
+      <svg class="hidden md:block absolute right-4 top-20 w-80 h-[36rem] opacity-20 pointer-events-none z-0" viewBox="0 0 240 520" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <defs>
-          <linearGradient id="windTowerFade" x1="120" y1="125" x2="120" y2="520" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stop-color="#091522" stop-opacity="0.45"/>
-            <stop offset="68%" stop-color="#091522" stop-opacity="0.16"/>
+          <linearGradient id="windFade" x1="120" y1="30" x2="120" y2="520" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#059669" stop-opacity="0.85"/>
+            <stop offset="52%" stop-color="#091522" stop-opacity="0.55"/>
             <stop offset="100%" stop-color="#091522" stop-opacity="0"/>
           </linearGradient>
-          <linearGradient id="orangeBladeTop" x1="120" y1="125" x2="76" y2="56" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stop-color="#ea580c" stop-opacity="0.72"/>
-            <stop offset="65%" stop-color="#f97316" stop-opacity="0.42"/>
-            <stop offset="100%" stop-color="#fb923c" stop-opacity="0.06"/>
-          </linearGradient>
-          <linearGradient id="orangeBladeRight" x1="120" y1="125" x2="182" y2="96" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stop-color="#ea580c" stop-opacity="0.72"/>
-            <stop offset="65%" stop-color="#f97316" stop-opacity="0.40"/>
-            <stop offset="100%" stop-color="#fb923c" stop-opacity="0.06"/>
-          </linearGradient>
-          <linearGradient id="orangeBladeBottom" x1="120" y1="125" x2="102" y2="198" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stop-color="#ea580c" stop-opacity="0.72"/>
-            <stop offset="65%" stop-color="#f97316" stop-opacity="0.38"/>
-            <stop offset="100%" stop-color="#fb923c" stop-opacity="0.05"/>
-          </linearGradient>
-          <radialGradient id="orangeHubGlow" cx="120" cy="125" r="24" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stop-color="#f97316" stop-opacity="0.45"/>
-            <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
-          </radialGradient>
         </defs>
-        <circle cx="120" cy="125" r="24" fill="url(#orangeHubGlow)"/>
-        <line x1="120" y1="520" x2="120" y2="125" stroke="url(#windTowerFade)" stroke-width="4.5"/>
-        <path d="M120 125L76 56" stroke="url(#orangeBladeTop)" stroke-width="4.5" stroke-linecap="round"/>
-        <path d="M120 125L182 96" stroke="url(#orangeBladeRight)" stroke-width="4.5" stroke-linecap="round"/>
-        <path d="M120 125L102 198" stroke="url(#orangeBladeBottom)" stroke-width="4.5" stroke-linecap="round"/>
-        <circle cx="120" cy="125" r="7" fill="#f97316" fill-opacity="0.65"/>
+        <line x1="120" y1="520" x2="120" y2="125" stroke="url(#windFade)" stroke-width="4.5"/>
+        <path d="M120 125L76 56M120 125L182 96M120 125L102 198" stroke="url(#windFade)" stroke-width="4.5" stroke-linecap="round"/>
+        <circle cx="120" cy="125" r="7" fill="url(#windFade)"/>
       </svg>
 
       <!-- HERO -->
@@ -297,6 +275,12 @@
 
     <!-- BARRA LATERALE VERDE LIME CONTINUA FINO IN FONDO (3/12) -->
     <aside class="lg:col-span-3 lime-accent-panel text-[#091522] p-5 sm:p-6 relative overflow-hidden border-t lg:border-t-0 lg:border-l border-[#9bc01d]">
+      <!-- Forma geometrica decorativa nel lato verde lime -->
+      <svg class="hidden lg:block absolute -right-8 top-10 w-44 h-64 opacity-25 pointer-events-none z-0" viewBox="0 0 180 260" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M10 20L170 55L135 230L20 190Z" stroke="#091522" stroke-width="5"/>
+        <line x1="170" y1="55" x2="20" y2="190" stroke="#091522" stroke-width="5"/>
+      </svg>
+
       <div class="relative z-10">
         <!-- Blocco iniziale Forniture & Supporto Diretto -->
         <div>
