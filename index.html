@@ -33,7 +33,7 @@
 
   <!-- TOP BAR -->
   <div class="bg-[#091522] text-slate-300 border-b border-white/10 text-xs">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-2 flex items-center justify-between">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2 flex items-center justify-between">
       <span class="hidden sm:inline tracking-wide text-slate-300">
         Rete Solare Srl · Fornitura Energia Elettrica · Trasparenza ARERA
       </span>
@@ -47,7 +47,7 @@
 
   <!-- HEADER & NAV -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200/90">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between gap-4">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between gap-4">
 
       <!-- LOGO RETE SOLARE -->
       <a href="#home" class="flex items-center gap-3 group shrink-0">
@@ -107,18 +107,18 @@
   <!-- BLOCCO UNICO SFUMATO DA BIANCO A LIME (SINISTRA -> DESTRA) -->
   <div class="unified-lime-surface relative overflow-x-clip">
 
-    <!-- Pala eolica estesa dall'hero fino all'altezza della sezione Servizi -->
-    <svg class="hidden md:block absolute right-4 top-20 w-72 h-[34rem] opacity-20 pointer-events-none z-0" viewBox="0 0 240 540" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <line x1="150" y1="540" x2="150" y2="115" stroke="#091522" stroke-width="3.5"/>
-      <path d="M150 115L110 52M150 115L205 88M150 115L135 182" stroke="#059669" stroke-width="3.5" stroke-linecap="round"/>
-      <circle cx="150" cy="115" r="6" fill="#091522"/>
-    </svg>
-
     <!-- HERO CON FASCIA LIME LATERALE E SFONDO CHIARO -->
     <section id="home" class="relative z-10">
       <div class="grid lg:grid-cols-12">
         <!-- Area Principale Chiara -->
         <div class="lg:col-span-9 text-[#091522] px-6 sm:px-10 py-16 md:py-24 relative">
+          <!-- Pala eolica ben visibile estesa fino all'altezza del riquadro Servizi -->
+          <svg class="hidden md:block absolute right-6 top-24 w-72 h-[33rem] opacity-30 pointer-events-none z-0" viewBox="0 0 240 520" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <line x1="150" y1="520" x2="150" y2="115" stroke="#091522" stroke-width="4"/>
+            <path d="M150 115L106 46M150 115L210 86M150 115L132 188" stroke="#091522" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="150" cy="115" r="6.5" fill="#091522"/>
+          </svg>
+
           <div class="max-w-2xl relative z-10">
             <div class="inline-flex items-center gap-2 bg-white/95 border border-emerald-200 rounded px-3 py-1 text-[11px] font-bold uppercase tracking-widest text-[#091522] mb-6 shadow-2xs">
               <span class="w-2 h-2 rounded-full bg-[#059669]"></span>
@@ -173,7 +173,7 @@
 
     <!-- AZIENDA & SERVIZI -->
     <section id="azienda" class="py-16 relative z-10">
-      <div class="max-w-6xl mx-auto px-6">
+      <div class="max-w-7xl mx-auto px-6">
         <div class="grid md:grid-cols-12 gap-8 items-stretch">
 
           <!-- Blocco Azienda -->
@@ -231,7 +231,7 @@
 
             <!-- Box Portale Offerte ARERA -->
             <div class="mt-6 pt-5 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-              <p class="text-xs text-slate-600 leading-relaxed max-w-lg">
+              <p class="text-xs text-slate-600 leading-relaxed max-w-2xl">
                 <strong class="text-[#091522]">Portale Offerte:</strong> il Portale Offerte, realizzato e gestito da Acquirente Unico come disposto dall’ARERA, consente ai Clienti di confrontare tutte le offerte PLACET disponibili sul mercato.
               </p>
               <a href="https://www.ilportaleofferte.it/portaleOfferte/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-4 py-2.5 rounded-md bg-[#1479d4] hover:bg-[#1064b0] text-white text-xs font-extrabold uppercase tracking-wider shrink-0 transition">
@@ -246,7 +246,7 @@
 
     <!-- INFO UTILI -->
     <section id="info" class="py-16 relative z-10">
-      <div class="max-w-5xl mx-auto px-6">
+      <div class="max-w-7xl mx-auto px-6">
         <div class="text-center mb-12">
           <span class="text-xs font-bold uppercase tracking-widest text-[#1479d4]">Trasparenza e Tutela</span>
           <h2 class="text-2xl font-extrabold text-[#091522] uppercase tracking-widest mt-1">
@@ -563,20 +563,20 @@
       </div>
     </section>
 
-    <!-- CONTATTI -->
+    <!-- CONTATTI (ESTESO ALLA LARGHEZZA PIENA DEL LAYOUT) -->
     <section id="contatti" class="py-16 relative z-10">
-      <div class="max-w-4xl mx-auto px-6">
+      <div class="max-w-7xl mx-auto px-6">
         <div class="text-center mb-10">
           <span class="text-xs font-bold uppercase tracking-widest text-[#1479d4]">Assistenza & Informazioni</span>
           <h2 class="text-2xl font-extrabold text-[#091522] uppercase tracking-wider mt-1">Contatti</h2>
           <p class="text-sm text-slate-600 mt-2">Compila il modulo per richiedere informazioni, assistenza o una verifica sulle tue forniture con Rete Solare Srl.</p>
         </div>
 
-        <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="bg-white p-8 rounded-xl border border-slate-200 border-t-4 border-t-[#1479d4] space-y-5">
+        <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="bg-white/95 p-8 sm:p-10 rounded-xl border border-slate-200 border-t-4 border-t-[#1479d4] space-y-5">
           <input type="hidden" name="access_key" value="INSERISCI-LA-TUA-CHIAVE-QUI" />
           <input type="hidden" name="subject" value="Nuovo contatto dal sito Rete Solare Srl" />
 
-          <div class="grid sm:grid-cols-2 gap-5">
+          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
             <div>
               <label class="block text-xs font-bold uppercase tracking-wider text-[#091522] mb-1.5">Nome e Cognome *</label>
               <input type="text" name="name" required placeholder="Mario Rossi" class="w-full border border-slate-300 rounded-lg px-4 py-2.5 text-sm bg-white text-[#091522] focus:border-[#1479d4] focus:outline-none" />
@@ -585,22 +585,19 @@
               <label class="block text-xs font-bold uppercase tracking-wider text-[#091522] mb-1.5">Telefono *</label>
               <input type="tel" name="phone" required placeholder="+39 000 0000000" class="w-full border border-slate-300 rounded-lg px-4 py-2.5 text-sm bg-white text-[#091522] focus:border-[#1479d4] focus:outline-none" />
             </div>
-          </div>
-
-          <div class="grid sm:grid-cols-2 gap-5">
             <div>
               <label class="block text-xs font-bold uppercase tracking-wider text-[#091522] mb-1.5">Email *</label>
               <input type="email" name="email" required placeholder="nome@esempio.it" class="w-full border border-slate-300 rounded-lg px-4 py-2.5 text-sm bg-white text-[#091522] focus:border-[#1479d4] focus:outline-none" />
             </div>
             <div>
               <label class="block text-xs font-bold uppercase tracking-wider text-[#091522] mb-1.5">Oggetto</label>
-              <input id="formOggetto" type="text" name="oggetto" placeholder="Es. Analisi bolletta, Voltura, Informazioni..." class="w-full border border-slate-300 rounded-lg px-4 py-2.5 text-sm bg-white text-[#091522] focus:border-[#1479d4] focus:outline-none" />
+              <input id="formOggetto" type="text" name="oggetto" placeholder="Es. Analisi bolletta, Voltura..." class="w-full border border-slate-300 rounded-lg px-4 py-2.5 text-sm bg-white text-[#091522] focus:border-[#1479d4] focus:outline-none" />
             </div>
           </div>
 
           <div>
             <label class="block text-xs font-bold uppercase tracking-wider text-[#091522] mb-1.5">Messaggio</label>
-            <textarea id="formMessaggio" name="message" rows="3" placeholder="Scrivi qui la tua richiesta..." class="w-full border border-slate-300 rounded-lg px-4 py-2.5 text-sm bg-white text-[#091522] focus:border-[#1479d4] focus:outline-none"></textarea>
+            <textarea id="formMessaggio" name="message" rows="4" placeholder="Scrivi qui la tua richiesta..." class="w-full border border-slate-300 rounded-lg px-4 py-2.5 text-sm bg-white text-[#091522] focus:border-[#1479d4] focus:outline-none"></textarea>
           </div>
 
           <div id="formFeedback" class="hidden rounded-lg p-3.5 text-xs font-semibold"></div>
@@ -618,7 +615,7 @@
   <!-- FOOTER -->
   <footer>
     <div class="bg-[#091522] text-white py-14 border-t-4 border-[#6ee048]">
-      <div class="max-w-5xl mx-auto px-6">
+      <div class="max-w-7xl mx-auto px-6">
         <div class="mb-6">
           <div class="text-lg font-extrabold tracking-[0.04em] uppercase">RETE SOLARE SRL</div>
         </div>
@@ -637,7 +634,7 @@
     </div>
 
     <div class="bg-[#060e17] text-slate-300 py-5 border-t border-white/10">
-      <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
         <p>Copyright © 2026 <span class="text-[#b7df2d] font-semibold">Rete Solare Srl</span></p>
         <div class="flex items-center gap-3">
           <a href="#contatti" class="hover:text-white transition">Privacy Policy</a>
