@@ -22,6 +22,12 @@
     .lime-accent-panel {
       background-color: #b7df2d;
     }
+    .info-green-bar {
+      background-color: #6ab04c;
+    }
+    .info-green-bar:hover {
+      background-color: #5a9c3e;
+    }
   </style>
 </head>
 <body class="bg-white text-[#0b192c] antialiased">
@@ -54,11 +60,8 @@
               <stop offset="100%" stop-color="#1479d4"/>
             </linearGradient>
           </defs>
-          <!-- Cornice cella energetica -->
           <rect x="3" y="6" width="52" height="32" rx="6" stroke="url(#rsGrad)" stroke-width="2.6" fill="none"/>
-          <!-- Polo positivo -->
           <path d="M56 16.5H59.5C60.8807 16.5 62 17.6193 62 19V25C62 26.3807 60.8807 27.5 59.5 27.5H56" stroke="url(#rsGrad)" stroke-width="2.6" stroke-linecap="round"/>
-          <!-- 3 barre interne -->
           <path d="M11 13H19.5C20.3284 13 21 13.6716 21 14.5V29.5C21 30.3284 20.3284 31 19.5 31H11V13Z" fill="#6ee048"/>
           <rect x="24" y="13" width="11" height="18" rx="1.5" fill="#28b8c9"/>
           <path d="M38 13H46.5C47.3284 13 48 13.6716 48 14.5V29.5C48 30.3284 47.3284 31 46.5 31H38V13Z" fill="#1479d4"/>
@@ -102,12 +105,10 @@
     </div>
   </header>
 
-  <!-- HERO CON FASCIA LIME LATERALE E SFONDO SCURO ENERGIA -->
+  <!-- HERO -->
   <section id="home" class="relative overflow-hidden border-b border-slate-200">
     <div class="grid lg:grid-cols-12">
-      <!-- Area Principale -->
       <div class="lg:col-span-9 hero-grid-bg text-white px-6 sm:px-10 py-16 md:py-24 relative">
-        <!-- SVG pale eoliche / linee di rete sullo sfondo -->
         <svg class="hidden md:block absolute right-6 bottom-0 w-72 h-72 opacity-15 pointer-events-none" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <line x1="150" y1="240" x2="150" y2="95" stroke="#ffffff" stroke-width="3"/>
           <path d="M150 95L110 32M150 95L205 68M150 95L135 162" stroke="#6ee048" stroke-width="3" stroke-linecap="round"/>
@@ -139,7 +140,6 @@
         </div>
       </div>
 
-      <!-- Colonna Laterale Verde Lime con geometrie scure -->
       <div class="lg:col-span-3 lime-accent-panel text-[#091522] p-8 flex flex-col justify-between relative overflow-hidden border-t lg:border-t-0 lg:border-l border-[#9bc01d]">
         <svg class="hidden lg:block absolute -right-8 top-10 w-44 h-64 opacity-25 pointer-events-none" viewBox="0 0 180 260" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <path d="M10 20L170 55L135 230L20 190Z" stroke="#091522" stroke-width="5"/>
@@ -171,7 +171,6 @@
     <div class="max-w-6xl mx-auto px-6">
       <div class="grid md:grid-cols-12 gap-8 items-stretch">
 
-        <!-- Blocco Azienda -->
         <div class="md:col-span-5 bg-[#091522] text-white p-8 sm:p-10 rounded-xl border-t-4 border-t-[#6ee048] flex flex-col justify-between">
           <div>
             <span class="inline-block text-[11px] font-bold uppercase tracking-widest text-[#b7df2d] mb-2">Azienda</span>
@@ -185,7 +184,6 @@
           </div>
         </div>
 
-        <!-- Blocco Servizi -->
         <div id="servizi" class="md:col-span-7 bg-white border border-slate-200 p-8 sm:p-10 rounded-xl flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between mb-6">
@@ -223,61 +221,138 @@
               </div>
             </div>
           </div>
-
-          <!-- Box Portale Offerte ARERA -->
-          <div class="mt-6 pt-5 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <p class="text-xs text-slate-600 leading-relaxed max-w-lg">
-              <strong class="text-[#091522]">Portale Offerte:</strong> il Portale Offerte, realizzato e gestito da Acquirente Unico come disposto dall’ARERA, consente ai Clienti di confrontare tutte le offerte PLACET disponibili sul mercato.
-            </p>
-            <a href="https://www.ilportaleofferte.it/portaleOfferte/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-4 py-2.5 rounded-md bg-[#1479d4] hover:bg-[#1064b0] text-white text-xs font-extrabold uppercase tracking-wider shrink-0 transition">
-              Vai al Portale →
-            </a>
-          </div>
         </div>
 
       </div>
     </div>
   </section>
 
-  <!-- INFO UTILI -->
-  <section id="info" class="py-16 bg-[#f7f8f6] border-b border-slate-200">
+  <!-- PORTALE OFFERTE + INFO (LAYOUT COME SCREENSHOT) -->
+  <section id="info" class="py-16 bg-white">
     <div class="max-w-5xl mx-auto px-6">
-      <div class="text-center mb-12">
-        <span class="text-xs font-bold uppercase tracking-widest text-[#1479d4]">Trasparenza e Tutela</span>
-        <h2 class="text-2xl font-extrabold text-[#091522] uppercase tracking-widest mt-1">
-          INFO UTILI
+
+      <!-- Banner Portale Offerte -->
+      <div class="bg-white border border-slate-200/90 rounded-sm px-6 sm:px-10 py-8 mb-14 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="flex items-center gap-3 shrink-0">
+          <div class="leading-tight text-right">
+            <div class="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#1e3a8a] lowercase">portale offerte</div>
+            <div class="text-[11px] font-medium text-[#1e3a8a]">energia elettrica</div>
+          </div>
+          <div class="flex items-center -space-x-1" aria-hidden="true">
+            <span class="w-8 h-10 rounded-full border-[4px] border-[#6d28d9] inline-block"></span>
+            <span class="w-8 h-10 rounded-full border-[4px] border-[#a21caf] inline-block"></span>
+          </div>
+        </div>
+
+        <p class="text-xs sm:text-sm text-slate-700 leading-relaxed max-w-md text-center md:text-left">
+          Nasce il Portale Offerte, realizzato e gestito da Acquirente Unico, come disposto dall’ARERA, per confrontare tutte le offerte PLACET disponibili sul mercato.
+        </p>
+
+        <a href="https://www.ilportaleofferte.it/portaleOfferte/" target="_blank" rel="noopener noreferrer" class="bg-[#2589bd] hover:bg-[#1d6f9a] text-white text-[11px] font-bold uppercase tracking-wider px-6 py-3 rounded-xs shrink-0 transition">
+          VAI AL PORTALE
+        </a>
+      </div>
+
+      <!-- Titolo INFO centrato -->
+      <div class="text-center mb-10">
+        <h2 class="text-2xl sm:text-[26px] font-bold text-[#2b9eb3] uppercase tracking-wider">
+          INFO
         </h2>
       </div>
 
-      <div class="grid md:grid-cols-12 gap-10 items-start">
-        <div class="md:col-span-4 flex flex-col items-center justify-center pt-2 text-center">
-          <div class="w-20 h-20 rounded-xl bg-[#091522] flex items-center justify-center mb-3">
-            <svg class="w-12 h-9" viewBox="0 0 64 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <rect x="3" y="6" width="52" height="32" rx="6" stroke="#6ee048" stroke-width="2.6"/>
-              <path d="M56 17H59.5C60.6 17 61.5 17.9 61.5 19V25C61.5 26.1 60.6 27 59.5 27H56" stroke="#28b8c9" stroke-width="2.6" stroke-linecap="round"/>
-              <rect x="11" y="13" width="10" height="18" rx="1.5" fill="#6ee048"/>
-              <rect x="24" y="13" width="11" height="18" rx="1.5" fill="#28b8c9"/>
-              <rect x="38" y="13" width="10" height="18" rx="1.5" fill="#1479d4"/>
-            </svg>
-          </div>
-          <span class="text-xs font-extrabold uppercase tracking-widest text-[#091522]">Rete Solare Srl</span>
-          <span class="text-[11px] text-slate-500 mt-1">Informative normate ARERA</span>
+      <!-- Griglia: Lampadina a sinistra + Fisarmonica verde a destra -->
+      <div class="grid md:grid-cols-12 gap-8 md:gap-12 items-start">
+
+        <!-- Icona Lampadina Stilizzata -->
+        <div class="md:col-span-4 flex flex-col items-center justify-center pt-2">
+          <svg class="w-36 h-36" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Icona Info Energia">
+            <!-- Raggi -->
+            <line x1="80" y1="10" x2="80" y2="26" stroke="#2b9eb3" stroke-width="5" stroke-linecap="round"/>
+            <line x1="36" y1="26" x2="48" y2="38" stroke="#2b9eb3" stroke-width="5" stroke-linecap="round"/>
+            <line x1="124" y1="26" x2="112" y2="38" stroke="#2b9eb3" stroke-width="5" stroke-linecap="round"/>
+            <line x1="16" y1="68" x2="32" y2="71" stroke="#2b9eb3" stroke-width="5" stroke-linecap="round"/>
+            <line x1="144" y1="68" x2="128" y2="71" stroke="#2b9eb3" stroke-width="5" stroke-linecap="round"/>
+            <!-- Corpo lampadina con 3 barre -->
+            <path d="M52 54C52 38.5 64.5 26 80 26C95.5 26 108 38.5 108 54C108 65 101.5 73 96 80V98H64V80C58.5 73 52 65 52 54Z" fill="#2b9eb3" fill-opacity="0.14"/>
+            <rect x="65" y="45" width="30" height="8" rx="1.5" fill="#6ab04c"/>
+            <rect x="65" y="58" width="30" height="8" rx="1.5" fill="#2b9eb3"/>
+            <rect x="65" y="71" width="30" height="8" rx="1.5" fill="#1e3a8a"/>
+            <!-- Attacco -->
+            <rect x="64" y="103" width="32" height="7" rx="2" fill="#2b9eb3"/>
+            <rect x="67" y="114" width="26" height="7" rx="2" fill="#2b9eb3"/>
+          </svg>
+          <span class="text-xs font-bold uppercase tracking-widest text-slate-500 mt-1">Rete Solare Srl</span>
         </div>
 
-        <div class="md:col-span-8 space-y-2.5" id="accordionContainer">
+        <!-- Fisarmonica Verde -->
+        <div class="md:col-span-8 space-y-1.5" id="accordionContainer">
 
-          <!-- 1. STANDARD DI QUALITÀ COMMERCIALE -->
-          <div class="border border-slate-200 rounded-lg overflow-hidden bg-white">
-            <button type="button" onclick="toggleAccordion(this)" class="w-full bg-[#091522] hover:bg-[#133952] text-white px-5 py-3.5 text-left text-xs font-bold tracking-wider uppercase flex items-center gap-3 transition">
-              <span class="text-base font-extrabold leading-none text-[#6ee048] symbol">+</span>
+          <!-- 1. RECLAMI (+ 1.2 Prescrizione degli importi) -->
+          <div class="overflow-hidden">
+            <button type="button" onclick="toggleAccordion(this)" class="w-full info-green-bar text-white px-4 py-3 text-left text-xs sm:text-[13px] font-semibold tracking-wide uppercase flex items-center gap-2.5 transition">
+              <span class="text-base font-bold leading-none symbol">+</span>
+              <span>RECLAMI</span>
+            </button>
+            <div class="hidden px-5 py-4 bg-[#f7f8f6] border border-t-0 border-slate-200 text-xs sm:text-sm text-slate-700 leading-relaxed space-y-3">
+              <p>Per presentare un reclamo scritto, il Cliente può compilare l’apposito modulo e inviarlo attraverso uno dei seguenti canali:</p>
+              <div class="p-3.5 rounded bg-white border border-slate-200 text-xs sm:text-sm text-[#091522] space-y-1">
+                <p class="font-extrabold uppercase tracking-wide">RETE SOLARE SRL</p>
+                <p>• Email: <a href="mailto:clienti@retesolare.it" class="text-[#1479d4] underline">clienti@retesolare.it</a></p>
+                <p>• Numero Verde: 800 012 423</p>
+                <p>• Servizio Clienti: +39 340 418 5692</p>
+                <p>• Pec: <a href="mailto:retesolare@pec.it" class="text-[#1479d4] underline">retesolare@pec.it</a></p>
+                <p>• Posta: Via No Name</p>
+              </div>
+              <div class="flex flex-wrap gap-2 pt-1">
+                <a href="#contatti" class="inline-block px-3.5 py-2 rounded bg-[#091522] text-[#b7df2d] text-[11px] font-bold uppercase tracking-wider hover:bg-[#133952] transition">
+                  SCARICA IL MODULO RECLAMI SCRITTI
+                </a>
+                <a href="#contatti" class="inline-block px-3.5 py-2 rounded bg-[#2589bd] text-white text-[11px] font-bold uppercase tracking-wider hover:bg-[#1d6f9a] transition">
+                  SCARICA IL MODULO DI RECLAMO PER LA FATTURAZIONE DI IMPORTI ANOMALI
+                </a>
+              </div>
+              <p class="font-semibold text-[#091522] pt-1">
+                Qualora non venga utilizzato il modulo dedicato, il reclamo dovrà contenere obbligatoriamente le seguenti informazioni:
+              </p>
+              <ol class="list-decimal list-inside space-y-1 text-xs sm:text-sm text-slate-700">
+                <li>Nome e cognome del Cliente</li>
+                <li>Indirizzo della fornitura</li>
+                <li>L’indirizzo di recapito (se diverso dall’indirizzo di fornitura) o l’indirizzo di posta elettronica presso il quale si desidera ricevere la risposta</li>
+                <li>Il tipo di servizio oggetto del reclamo (energia elettrica)</li>
+                <li>Il codice alfanumerico che identifica il punto di prelievo dell’energia elettrica (POD), oppure il Numero Cliente</li>
+                <li>Una breve descrizione del reclamo</li>
+                <li>Qualora il reclamo riguardi importi e/o rettifiche di fatturazione, l’indicazione dell’autolettura e della data di rilevazione</li>
+              </ol>
+              <p>
+                Prima di inviare un reclamo scritto è possibile contattare <strong>RETE SOLARE SRL</strong> scrivendo a <a href="mailto:clienti@retesolare.it" class="text-[#1479d4] underline">clienti@retesolare.it</a> o chiamando il Numero Verde <strong>800 012 423</strong> oppure il Servizio Clienti <strong>+39 340 418 5692</strong>
+              </p>
+              <p>Un nostro consulente sarà a disposizione per fornire assistenza.</p>
+
+              <div class="pt-3 border-t border-slate-200 space-y-2">
+                <p class="font-bold text-[#091522]">1.2 Prescrizione degli importi</p>
+                <p>In conformità alla normativa vigente e alle disposizioni di ARERA, <strong>RETE SOLARE SRL</strong> informa che i corrispettivi relativi alla fornitura di energia elettrica sono soggetti a prescrizione biennale.</p>
+                <p>La disciplina della prescrizione biennale si applica ai clienti domestici e alle microimprese, come definiti dalla normativa vigente.</p>
+                <p>Il diritto del venditore a richiedere il pagamento degli importi si prescrive in due anni a decorrere dalla data di esigibilità della fattura.</p>
+                <p>Qualora una bolletta contenga importi riferiti a consumi risalenti a oltre due anni, tali somme saranno evidenziate come prescrivibili.</p>
+                <p>In presenza di importi prescrivibili, il cliente è tenuto al pagamento esclusivamente delle somme riferite a consumi non prescritti.</p>
+                <p>Il cliente può comunicare la volontà di eccepire la prescrizione inviando una richiesta scritta a <strong>RETE SOLARE SRL</strong> attraverso i canali di contatto indicati sul sito, specificando i dati della fornitura e il riferimento alla fattura interessata.</p>
+                <p>La prescrizione non si applica nei casi in cui il ritardo nella fatturazione sia imputabile a comportamenti dolosi o colposi del cliente, come manomissioni del contatore o ostacoli alla rilevazione dei consumi.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. STANDARD DI QUALITÀ COMMERCIALE -->
+          <div class="overflow-hidden">
+            <button type="button" onclick="toggleAccordion(this)" class="w-full info-green-bar text-white px-4 py-3 text-left text-xs sm:text-[13px] font-semibold tracking-wide uppercase flex items-center gap-2.5 transition">
+              <span class="text-base font-bold leading-none symbol">+</span>
               <span>STANDARD DI QUALITÀ COMMERCIALE</span>
             </button>
-            <div class="hidden px-5 py-4 bg-white text-xs sm:text-sm text-slate-600 leading-relaxed space-y-3">
+            <div class="hidden px-5 py-4 bg-[#f7f8f6] border border-t-0 border-slate-200 text-xs sm:text-sm text-slate-700 leading-relaxed space-y-3">
               <p class="font-bold text-[#091522]">Standard di qualità commerciale del servizio di vendita</p>
               <p>Nelle tabelle seguenti sono riportati i livelli di riferimento degli standard di qualità commerciali “specifici” e “generali” per il servizio di vendita dell’energia elettrica di cui all’allegato A della Delibera ARERA n. ARG/com/164/08 e s.m.i. (TIQV).</p>
 
               <p class="font-bold text-[#091522] uppercase text-xs tracking-wider pt-1">Standard specifici di qualità</p>
-              <div class="overflow-x-auto border border-slate-200 rounded-lg">
+              <div class="overflow-x-auto border border-slate-200 rounded bg-white">
                 <table class="w-full text-left border-collapse text-xs">
                   <thead>
                     <tr class="bg-[#091522] text-white">
@@ -321,7 +396,7 @@
               </p>
 
               <p class="font-bold text-[#091522] uppercase text-xs tracking-wider pt-1">Standard generali di qualità</p>
-              <div class="overflow-x-auto border border-slate-200 rounded-lg">
+              <div class="overflow-x-auto border border-slate-200 rounded bg-white">
                 <table class="w-full text-left border-collapse text-xs">
                   <thead>
                     <tr class="bg-[#091522] text-white">
@@ -352,7 +427,7 @@
 
               <div class="space-y-1.5 pt-1">
                 <p class="font-semibold text-[#091522]">Sono ulteriormente previsti i seguenti indennizzi automatici:</p>
-                <ul class="list-disc list-inside space-y-1 text-xs sm:text-sm text-slate-600">
+                <ul class="list-disc list-inside space-y-1 text-xs sm:text-sm text-slate-700">
                   <li>Indennizzo automatico per ritardi di emissione delle bollette sintetiche di periodo (TIF – Allegato A alla Delibera 463/2016/R/COM e s.m.i.)</li>
                   <li>Indennizzi per la sospensione della fornitura avvenuta senza la comunicazione di costituzione in mora (TIMOE – Allegato A alla Delibera 258/2015/R/com e s.m.i.)</li>
                 </ul>
@@ -360,20 +435,20 @@
             </div>
           </div>
 
-          <!-- 2. CONCILIAZIONE E RISOLUZIONE DELLE CONTROVERSIE -->
-          <div class="border border-slate-200 rounded-lg overflow-hidden bg-white">
-            <button type="button" onclick="toggleAccordion(this)" class="w-full bg-[#091522] hover:bg-[#133952] text-white px-5 py-3.5 text-left text-xs font-bold tracking-wider uppercase flex items-center gap-3 transition">
-              <span class="text-base font-extrabold leading-none text-[#6ee048] symbol">+</span>
+          <!-- 3. CONCILIAZIONE E RISOLUZIONE DELLE CONTROVERSIE -->
+          <div class="overflow-hidden">
+            <button type="button" onclick="toggleAccordion(this)" class="w-full info-green-bar text-white px-4 py-3 text-left text-xs sm:text-[13px] font-semibold tracking-wide uppercase flex items-center gap-2.5 transition">
+              <span class="text-base font-bold leading-none symbol">+</span>
               <span>CONCILIAZIONE E RISOLUZIONE DELLE CONTROVERSIE</span>
             </button>
-            <div class="hidden px-5 py-4 bg-white text-xs sm:text-sm text-slate-600 leading-relaxed space-y-3">
+            <div class="hidden px-5 py-4 bg-[#f7f8f6] border border-t-0 border-slate-200 text-xs sm:text-sm text-slate-700 leading-relaxed space-y-3">
               <p class="font-bold text-[#091522]">Servizio Conciliazione ARERA</p>
               <p>Il Servizio Conciliazione, istituito dall’Autorità di Regolazione per Energia Reti e Ambiente (ARERA), è una procedura gratuita e interamente online volta alla risoluzione delle controversie tra il Cliente finale e l’Operatore.</p>
               <p>Il Servizio Conciliazione ARERA è gestito da Acquirente Unico S.p.A. per conto dell’Autorità e si svolge in conformità alla normativa europea in materia di risoluzione alternativa delle controversie (ADR – Alternative Dispute Resolution).</p>
               <p>Il Servizio Conciliazione ARERA è iscritto nell’elenco degli organismi ADR europei in materia di consumo.</p>
 
               <p class="font-bold text-[#091522] pt-1">Chi può accedere al Servizio</p>
-              <ul class="list-disc list-inside space-y-1 text-xs sm:text-sm text-slate-600">
+              <ul class="list-disc list-inside space-y-1 text-xs sm:text-sm text-slate-700">
                 <li>Clienti domestici</li>
                 <li>Clienti non domestici connessi in Bassa e Media Tensione (energia elettrica)</li>
                 <li>Soggetti che sono al contempo produttori e clienti finali di energia elettrica (Prosumer)</li>
@@ -385,19 +460,19 @@
 
               <p class="font-bold text-[#091522] pt-1">Quando e come è possibile accedere al Servizio</p>
               <p>Il Servizio di Conciliazione è attivabile esclusivamente dopo aver inviato un reclamo scritto a <strong>RETE SOLARE SRL</strong> e qualora:</p>
-              <ul class="list-disc list-inside space-y-1 text-xs sm:text-sm text-slate-600">
+              <ul class="list-disc list-inside space-y-1 text-xs sm:text-sm text-slate-700">
                 <li>sia stata ricevuta una risposta ritenuta insoddisfacente</li>
                 <li>oppure siano decorsi 40 giorni dall’invio del reclamo senza aver ricevuto risposta</li>
               </ul>
 
               <p>È possibile presentare la domanda di conciliazione secondo le seguenti modalità:</p>
-              <ul class="list-disc list-inside space-y-1 text-xs sm:text-sm text-slate-600">
+              <ul class="list-disc list-inside space-y-1 text-xs sm:text-sm text-slate-700">
                 <li>Procedura online tramite sito web del Servizio Conciliazione</li>
                 <li>Procedura offline tramite presentazione della domanda di conciliazione mediante posta, fax o eventuali altri canali indicati nel sito web del Servizio Conciliazione. La relativa documentazione potrà essere inviata a “Servizio Conciliazione presso Acquirente Unico S.p.A, v. Guidubaldo del Monte 45 (Roma)”, fax 06-80112087</li>
               </ul>
 
               <p class="font-bold text-[#091522] pt-1">Elementi obbligatori della domanda di conciliazione</p>
-              <ol class="list-decimal list-inside space-y-1 text-xs sm:text-sm text-slate-600">
+              <ol class="list-decimal list-inside space-y-1 text-xs sm:text-sm text-slate-700">
                 <li>Nome del Cliente o utente finale e del delegato, ove presente</li>
                 <li>Recapito telefonico e indirizzo di posta elettronica del Cliente o Utente finale o del delegato, ove presente</li>
                 <li>Denominazione dell’Operatore</li>
@@ -406,7 +481,7 @@
               </ol>
 
               <p class="font-bold text-[#091522] pt-1">Documenti da allegare obbligatoriamente</p>
-              <ol class="list-decimal list-inside space-y-1 text-xs sm:text-sm text-slate-600">
+              <ol class="list-decimal list-inside space-y-1 text-xs sm:text-sm text-slate-700">
                 <li>Copia del documento di identità in corso di validità della Parte</li>
                 <li>Copia del reclamo o del rinvio in conciliazione disposto in sede giudiziale</li>
                 <li>Copia della ricevuta o avviso di ricezione del reclamo da parte dell’Operatore, se presente</li>
@@ -433,16 +508,16 @@
             </div>
           </div>
 
-          <!-- 3. MIX ENERGETICO -->
-          <div class="border border-slate-200 rounded-lg overflow-hidden bg-white">
-            <button type="button" onclick="toggleAccordion(this)" class="w-full bg-[#091522] hover:bg-[#133952] text-white px-5 py-3.5 text-left text-xs font-bold tracking-wider uppercase flex items-center gap-3 transition">
-              <span class="text-base font-extrabold leading-none text-[#6ee048] symbol">+</span>
+          <!-- 4. MIX ENERGETICO -->
+          <div class="overflow-hidden">
+            <button type="button" onclick="toggleAccordion(this)" class="w-full info-green-bar text-white px-4 py-3 text-left text-xs sm:text-[13px] font-semibold tracking-wide uppercase flex items-center gap-2.5 transition">
+              <span class="text-base font-bold leading-none symbol">+</span>
               <span>MIX ENERGETICO</span>
             </button>
-            <div class="hidden px-5 py-4 bg-white text-xs sm:text-sm text-slate-600 leading-relaxed space-y-3">
+            <div class="hidden px-5 py-4 bg-[#f7f8f6] border border-t-0 border-slate-200 text-xs sm:text-sm text-slate-700 leading-relaxed space-y-3">
               <p>Il mix energetico rappresenta l’insieme delle fonti primarie utilizzate per la produzione dell’energia elettrica.</p>
               <p>In conformità alla normativa vigente, <strong>RETE SOLARE SRL</strong> riporta le informazioni relative:</p>
-              <ul class="list-disc list-inside space-y-1 text-xs sm:text-sm text-slate-600">
+              <ul class="list-disc list-inside space-y-1 text-xs sm:text-sm text-slate-700">
                 <li>al mix medio nazionale di energia elettrica immessa nel sistema elettrico italiano</li>
                 <li>al mix energetico utilizzato per la produzione dell’energia elettrica venduta da <strong>RETE SOLARE SRL</strong></li>
               </ul>
@@ -455,13 +530,24 @@
             </div>
           </div>
 
-          <!-- 4. IMPOSTE E CONSUMI -->
-          <div class="border border-slate-200 rounded-lg overflow-hidden bg-white">
-            <button type="button" onclick="toggleAccordion(this)" class="w-full bg-[#091522] hover:bg-[#133952] text-white px-5 py-3.5 text-left text-xs font-bold tracking-wider uppercase flex items-center gap-3 transition">
-              <span class="text-base font-extrabold leading-none text-[#6ee048] symbol">+</span>
+          <!-- 5. GLOSSARIO ENERGIA -->
+          <div class="overflow-hidden">
+            <button type="button" onclick="toggleAccordion(this)" class="w-full info-green-bar text-white px-4 py-3 text-left text-xs sm:text-[13px] font-semibold tracking-wide uppercase flex items-center gap-2.5 transition">
+              <span class="text-base font-bold leading-none symbol">+</span>
+              <span>GLOSSARIO ENERGIA</span>
+            </button>
+            <div class="hidden px-5 py-4 bg-[#f7f8f6] border border-t-0 border-slate-200 text-xs sm:text-sm text-slate-700 leading-relaxed">
+              Guida per leggere facilmente le voci della bolletta dell’energia elettrica (POD, spesa per la materia energia, trasporto e gestione del contatore, oneri di sistema).
+            </div>
+          </div>
+
+          <!-- 6. IMPOSTE E CONSUMI -->
+          <div class="overflow-hidden">
+            <button type="button" onclick="toggleAccordion(this)" class="w-full info-green-bar text-white px-4 py-3 text-left text-xs sm:text-[13px] font-semibold tracking-wide uppercase flex items-center gap-2.5 transition">
+              <span class="text-base font-bold leading-none symbol">+</span>
               <span>IMPOSTE E CONSUMI</span>
             </button>
-            <div class="hidden px-5 py-4 bg-white text-xs sm:text-sm text-slate-600 leading-relaxed space-y-3">
+            <div class="hidden px-5 py-4 bg-[#f7f8f6] border border-t-0 border-slate-200 text-xs sm:text-sm text-slate-700 leading-relaxed space-y-3">
               <div>
                 <p class="font-bold text-[#091522] mb-1">Imposte</p>
                 <p>La bolletta indica l’aliquota delle imposte previste dalla normativa fiscale vigente, le quantità alle quali l’aliquota è applicata e l’importo dovuto.</p>
@@ -469,7 +555,7 @@
               <div>
                 <p class="font-bold text-[#091522] mb-1">Consumi</p>
                 <p>I dati di consumo sono nella disponibilità dei seguenti soggetti:</p>
-                <ul class="list-disc list-inside space-y-1 text-xs sm:text-sm text-slate-600 mt-1">
+                <ul class="list-disc list-inside space-y-1 text-xs sm:text-sm text-slate-700 mt-1">
                   <li>Distributore</li>
                   <li>Sistema Informativo integrato</li>
                   <li>Venditore</li>
@@ -479,33 +565,32 @@
             </div>
           </div>
 
-          <!-- 5. DATI CATASTALI & PORTALE OFFERTE -->
-          <div class="border border-slate-200 rounded-lg overflow-hidden bg-white">
-            <button type="button" onclick="toggleAccordion(this)" class="w-full bg-[#091522] hover:bg-[#133952] text-white px-5 py-3.5 text-left text-xs font-bold tracking-wider uppercase flex items-center gap-3 transition">
-              <span class="text-base font-extrabold leading-none text-[#6ee048] symbol">+</span>
-              <span>DATI CATASTALI E PORTALE OFFERTE</span>
+          <!-- 7. DATI CATASTALI -->
+          <div class="overflow-hidden">
+            <button type="button" onclick="toggleAccordion(this)" class="w-full info-green-bar text-white px-4 py-3 text-left text-xs sm:text-[13px] font-semibold tracking-wide uppercase flex items-center gap-2.5 transition">
+              <span class="text-base font-bold leading-none symbol">+</span>
+              <span>DATI CATASTALI</span>
             </button>
-            <div class="hidden px-5 py-4 bg-white text-xs sm:text-sm text-slate-600 leading-relaxed space-y-3">
+            <div class="hidden px-5 py-4 bg-[#f7f8f6] border border-t-0 border-slate-200 text-xs sm:text-sm text-slate-700 leading-relaxed space-y-3">
+              <p>Comunicazione dei dati catastali identificativi dell’immobile in cui è attiva la fornitura di energia elettrica secondo quanto previsto dalla normativa vigente.</p>
               <div>
                 <a href="#contatti" class="inline-block px-3.5 py-2 rounded bg-[#091522] text-[#b7df2d] text-xs font-bold uppercase tracking-wider hover:bg-[#133952] transition">
                   SCARICA IL MODULO DATI CATASTALI
                 </a>
-              </div>
-              <div class="pt-1 space-y-1">
-                <p class="font-bold text-[#091522]">Portale Offerte</p>
-                <p>Il Portale Offerte, realizzato e gestito da Acquirente Unico come disposto dall’ARERA, consente ai Clienti di confrontare tutte le offerte PLACET disponibili sul mercato.</p>
-                <p>Vai al portale: <a href="https://www.ilportaleofferte.it/portaleOfferte/" target="_blank" rel="noopener noreferrer" class="text-[#1479d4] underline break-all">https://www.ilportaleofferte.it/portaleOfferte/</a></p>
               </div>
             </div>
           </div>
 
         </div>
       </div>
+
+      <!-- Barra verde inferiore come nello screenshot -->
+      <div class="h-4 bg-[#6ab04c] mt-14 rounded-xs" aria-hidden="true"></div>
     </div>
   </section>
 
   <!-- CONTATTI -->
-  <section id="contatti" class="py-16 bg-white">
+  <section id="contatti" class="py-16 bg-[#f7f8f6] border-t border-slate-200">
     <div class="max-w-4xl mx-auto px-6">
       <div class="text-center mb-10">
         <span class="text-xs font-bold uppercase tracking-widest text-[#1479d4]">Assistenza & Informazioni</span>
@@ -513,7 +598,7 @@
         <p class="text-sm text-slate-600 mt-2">Compila il modulo per richiedere informazioni, assistenza o una verifica sulle tue forniture con Rete Solare Srl.</p>
       </div>
 
-      <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="bg-[#f7f8f6] p-8 rounded-xl border border-slate-200 border-t-4 border-t-[#1479d4] space-y-5">
+      <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="bg-white p-8 rounded-xl border border-slate-200 border-t-4 border-t-[#1479d4] space-y-5">
         <input type="hidden" name="access_key" value="INSERISCI-LA-TUA-CHIAVE-QUI" />
         <input type="hidden" name="subject" value="Nuovo contatto dal sito Rete Solare Srl" />
 
@@ -535,7 +620,7 @@
           </div>
           <div>
             <label class="block text-xs font-bold uppercase tracking-wider text-[#091522] mb-1.5">Oggetto</label>
-            <input id="formOggetto" type="text" name="oggetto" placeholder="Es. Analisi bolletta, Voltura, Informazioni..." class="w-full border border-slate-300 rounded-lg px-4 py-2.5 text-sm bg-white text-[#091522] focus:border-[#1479d4] focus:outline-none" />
+            <input id="formOggetto" type="text" name="oggetto" placeholder="Es. Analisi bolletta, Voltura, Reclamo..." class="w-full border border-slate-300 rounded-lg px-4 py-2.5 text-sm bg-white text-[#091522] focus:border-[#1479d4] focus:outline-none" />
           </div>
         </div>
 
@@ -568,8 +653,8 @@
           </div>
           <div class="pt-2">
             <p>Lunedì - Venerdì 9:00 - 18:00</p>
-            <p>info@retesolare.it</p>
-            <p>Numero Verde: 800 000 000</p>
+            <p>clienti@retesolare.it · info@retesolare.it</p>
+            <p>Numero Verde: 800 012 423 · Servizio Clienti: +39 340 418 5692</p>
           </div>
         </div>
       </div>
