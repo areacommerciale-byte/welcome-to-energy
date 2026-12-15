@@ -60,8 +60,11 @@
               <stop offset="100%" stop-color="#1479d4"/>
             </linearGradient>
           </defs>
+          <!-- Cornice cella energetica -->
           <rect x="3" y="6" width="52" height="32" rx="6" stroke="url(#rsGrad)" stroke-width="2.6" fill="none"/>
+          <!-- Polo positivo -->
           <path d="M56 16.5H59.5C60.8807 16.5 62 17.6193 62 19V25C62 26.3807 60.8807 27.5 59.5 27.5H56" stroke="url(#rsGrad)" stroke-width="2.6" stroke-linecap="round"/>
+          <!-- 3 barre interne -->
           <path d="M11 13H19.5C20.3284 13 21 13.6716 21 14.5V29.5C21 30.3284 20.3284 31 19.5 31H11V13Z" fill="#6ee048"/>
           <rect x="24" y="13" width="11" height="18" rx="1.5" fill="#28b8c9"/>
           <path d="M38 13H46.5C47.3284 13 48 13.6716 48 14.5V29.5C48 30.3284 47.3284 31 46.5 31H38V13Z" fill="#1479d4"/>
@@ -231,20 +234,21 @@
   <section id="info" class="py-16 bg-white">
     <div class="max-w-5xl mx-auto px-6">
 
-      <!-- Banner Portale Offerte -->
+      <!-- Banner Portale Offerte (stile screenshot) -->
       <div class="bg-white border border-slate-200/90 rounded-sm px-6 sm:px-10 py-8 mb-14 flex flex-col md:flex-row items-center justify-between gap-6">
-        <div class="flex items-center gap-3 shrink-0">
-          <div class="leading-tight text-right">
-            <div class="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#1e3a8a] lowercase">portale offerte</div>
-            <div class="text-[11px] font-medium text-[#1e3a8a]">energia elettrica</div>
+        <div class="flex items-center gap-2.5 shrink-0">
+          <div class="leading-none text-right">
+            <div class="text-2xl sm:text-[28px] font-bold tracking-tight text-[#1e3a8a] lowercase">portale offerte</div>
+            <div class="text-[11px] font-normal text-[#1e3a8a] mt-1">luce e gas</div>
           </div>
-          <div class="flex items-center -space-x-1" aria-hidden="true">
-            <span class="w-8 h-10 rounded-full border-[4px] border-[#6d28d9] inline-block"></span>
-            <span class="w-8 h-10 rounded-full border-[4px] border-[#a21caf] inline-block"></span>
-          </div>
+          <!-- Logo PO con due anelli viola/fucsia come nello screen -->
+          <svg class="w-16 h-12 shrink-0" viewBox="0 0 76 54" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logo Portale Offerte">
+            <circle cx="24" cy="28" r="15" stroke="#5b2c83" stroke-width="5.5" fill="none"/>
+            <circle cx="52" cy="28" r="15" stroke="#9b2c6f" stroke-width="5.5" fill="none"/>
+          </svg>
         </div>
 
-        <p class="text-xs sm:text-sm text-slate-700 leading-relaxed max-w-md text-center md:text-left">
+        <p class="text-xs sm:text-[13px] text-slate-700 leading-relaxed max-w-md text-center md:text-left">
           Nasce il Portale Offerte, realizzato e gestito da Acquirente Unico, come disposto dall’ARERA, per confrontare tutte le offerte PLACET disponibili sul mercato.
         </p>
 
@@ -260,28 +264,35 @@
         </h2>
       </div>
 
-      <!-- Griglia: Lampadina a sinistra + Fisarmonica verde a destra -->
+      <!-- Griglia: Tuo Logo a sinistra + Fisarmonica verde a destra -->
       <div class="grid md:grid-cols-12 gap-8 md:gap-12 items-start">
 
-        <!-- Icona Lampadina Stilizzata -->
-        <div class="md:col-span-4 flex flex-col items-center justify-center pt-2">
-          <svg class="w-36 h-36" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Icona Info Energia">
-            <!-- Raggi -->
-            <line x1="80" y1="10" x2="80" y2="26" stroke="#2b9eb3" stroke-width="5" stroke-linecap="round"/>
-            <line x1="36" y1="26" x2="48" y2="38" stroke="#2b9eb3" stroke-width="5" stroke-linecap="round"/>
-            <line x1="124" y1="26" x2="112" y2="38" stroke="#2b9eb3" stroke-width="5" stroke-linecap="round"/>
-            <line x1="16" y1="68" x2="32" y2="71" stroke="#2b9eb3" stroke-width="5" stroke-linecap="round"/>
-            <line x1="144" y1="68" x2="128" y2="71" stroke="#2b9eb3" stroke-width="5" stroke-linecap="round"/>
-            <!-- Corpo lampadina con 3 barre -->
-            <path d="M52 54C52 38.5 64.5 26 80 26C95.5 26 108 38.5 108 54C108 65 101.5 73 96 80V98H64V80C58.5 73 52 65 52 54Z" fill="#2b9eb3" fill-opacity="0.14"/>
-            <rect x="65" y="45" width="30" height="8" rx="1.5" fill="#6ab04c"/>
-            <rect x="65" y="58" width="30" height="8" rx="1.5" fill="#2b9eb3"/>
-            <rect x="65" y="71" width="30" height="8" rx="1.5" fill="#1e3a8a"/>
-            <!-- Attacco -->
-            <rect x="64" y="103" width="32" height="7" rx="2" fill="#2b9eb3"/>
-            <rect x="67" y="114" width="26" height="7" rx="2" fill="#2b9eb3"/>
-          </svg>
-          <span class="text-xs font-bold uppercase tracking-widest text-slate-500 mt-1">Rete Solare Srl</span>
+        <!-- Tuo Logo Rete Solare a sinistra -->
+        <div class="md:col-span-4 flex flex-col items-center justify-center pt-4 text-center">
+          <div class="flex flex-col items-center gap-2.5">
+            <svg class="w-24 h-16" viewBox="0 0 64 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logo Rete Solare">
+              <defs>
+                <linearGradient id="rsGradInfo" x1="4" y1="8" x2="54" y2="36" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#6ee048"/>
+                  <stop offset="52%" stop-color="#28b8c9"/>
+                  <stop offset="100%" stop-color="#1479d4"/>
+                </linearGradient>
+              </defs>
+              <rect x="3" y="6" width="52" height="32" rx="6" stroke="url(#rsGradInfo)" stroke-width="2.6" fill="none"/>
+              <path d="M56 16.5H59.5C60.8807 16.5 62 17.6193 62 19V25C62 26.3807 60.8807 27.5 59.5 27.5H56" stroke="url(#rsGradInfo)" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M11 13H19.5C20.3284 13 21 13.6716 21 14.5V29.5C21 30.3284 20.3284 31 19.5 31H11V13Z" fill="#6ee048"/>
+              <rect x="24" y="13" width="11" height="18" rx="1.5" fill="#28b8c9"/>
+              <path d="M38 13H46.5C47.3284 13 48 13.6716 48 14.5V29.5C48 30.3284 47.3284 31 46.5 31H38V13Z" fill="#1479d4"/>
+            </svg>
+            <div class="leading-none">
+              <div class="text-base font-extrabold tracking-[0.04em] text-[#091522] uppercase">
+                RETE SOLARE
+              </div>
+              <div class="text-[11px] font-medium tracking-[0.34em] text-slate-600 lowercase mt-1">
+                energia
+              </div>
+            </div>
+          </div>
         </div>
 
         <!-- Fisarmonica Verde -->
