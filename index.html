@@ -107,8 +107,8 @@
   <!-- BLOCCO UNICO CON BARRA LIME CONTINUA FINO IN FONDO -->
   <div class="unified-lime-surface grid lg:grid-cols-12 relative overflow-x-clip">
 
-    <!-- COLONNA SINISTRA / CENTRALE (9/12) -->
-    <div class="lg:col-span-9 relative">
+    <!-- COLONNA SINISTRA / CENTRALE (8/12) -->
+    <div class="lg:col-span-8 relative">
       <!-- Pala eolica ben visibile estesa fino all'altezza del riquadro Servizi -->
       <svg class="hidden md:block absolute right-6 top-24 w-72 h-[33rem] opacity-30 pointer-events-none z-0" viewBox="0 0 240 520" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <line x1="150" y1="520" x2="150" y2="115" stroke="#091522" stroke-width="4"/>
@@ -145,7 +145,7 @@
 
       <!-- AZIENDA & SERVIZI -->
       <section id="azienda" class="py-16 relative z-10">
-        <div class="max-w-7xl mx-auto px-6">
+        <div class="max-w-6xl mx-auto px-6">
           <div class="grid md:grid-cols-12 gap-8 items-stretch">
 
             <!-- Blocco Azienda -->
@@ -216,326 +216,7 @@
         </div>
       </section>
 
-      <!-- INFO UTILI -->
-      <section id="info" class="py-16 relative z-10">
-        <div class="max-w-7xl mx-auto px-6">
-          <div class="text-center mb-12">
-            <span class="text-xs font-bold uppercase tracking-widest text-[#1479d4]">Trasparenza e Tutela</span>
-            <h2 class="text-2xl font-extrabold text-[#091522] uppercase tracking-widest mt-1">
-              INFO UTILI
-            </h2>
-          </div>
-
-          <div class="grid md:grid-cols-12 gap-10 items-start">
-            <div class="md:col-span-4 flex flex-col items-center justify-center pt-2 text-center">
-              <div class="w-20 h-20 rounded-xl bg-white/90 border border-slate-200 flex items-center justify-center mb-3 shadow-2xs">
-                <svg class="w-12 h-9" viewBox="0 0 64 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                  <rect x="3" y="6" width="52" height="32" rx="6" stroke="#091522" stroke-width="2.6"/>
-                  <path d="M56 17H59.5C60.6 17 61.5 17.9 61.5 19V25C61.5 26.1 60.6 27 59.5 27H56" stroke="#28b8c9" stroke-width="2.6" stroke-linecap="round"/>
-                  <rect x="11" y="13" width="10" height="18" rx="1.5" fill="#6ee048"/>
-                  <rect x="24" y="13" width="11" height="18" rx="1.5" fill="#28b8c9"/>
-                  <rect x="38" y="13" width="10" height="18" rx="1.5" fill="#1479d4"/>
-                </svg>
-              </div>
-              <span class="text-xs font-extrabold uppercase tracking-widest text-[#091522]">Rete Solare Srl</span>
-              <span class="text-[11px] text-slate-500 mt-1">Informative normate ARERA</span>
-            </div>
-
-            <div class="md:col-span-8 space-y-2.5" id="accordionContainer">
-
-              <!-- 1. RECLAMI E PRESCRIZIONE BIENNALE -->
-              <div class="border border-slate-200 rounded-lg overflow-hidden bg-white/95">
-                <button type="button" onclick="toggleAccordion(this)" class="w-full bg-[#f7f8f6] hover:bg-slate-100 text-[#091522] px-5 py-3.5 text-left text-xs font-bold tracking-wider uppercase flex items-center gap-3 transition">
-                  <span class="text-base font-extrabold leading-none text-[#1479d4] symbol">+</span>
-                  <span>RECLAMI</span>
-                </button>
-                <div class="hidden px-5 py-4 bg-white border-t border-slate-200 text-xs sm:text-sm text-slate-600 leading-relaxed space-y-3">
-                  <p>Per presentare un reclamo scritto, il Cliente può compilare l’apposito modulo e inviarlo attraverso uno dei seguenti canali:</p>
-                  <div class="p-3.5 rounded-lg bg-[#f7f8f6] border border-slate-200 text-xs sm:text-sm text-[#091522] space-y-1">
-                    <p class="font-extrabold uppercase tracking-wide">RETE SOLARE SRL</p>
-                    <p>• Email: <a href="mailto:clienti@retesolare.it" class="text-[#1479d4] underline">clienti@retesolare.it</a></p>
-                    <p>• Numero Verde: 800 012 423</p>
-                    <p>• Servizio Clienti: +39 340 418 5692</p>
-                    <p>• Pec: <a href="mailto:retesolare@pec.it" class="text-[#1479d4] underline">retesolare@pec.it</a></p>
-                    <p>• Posta: Via No Name</p>
-                  </div>
-                  <div class="flex flex-wrap gap-2 pt-1">
-                    <a href="#contatti" class="inline-block px-3.5 py-2 rounded bg-[#091522] text-[#b7df2d] text-[11px] font-bold uppercase tracking-wider hover:bg-[#133952] transition">
-                      SCARICA IL MODULO RECLAMI SCRITTI
-                    </a>
-                    <a href="#contatti" class="inline-block px-3.5 py-2 rounded bg-[#1479d4] text-white text-[11px] font-bold uppercase tracking-wider hover:bg-[#1064b0] transition">
-                      SCARICA IL MODULO DI RECLAMO PER LA FATTURAZIONE DI IMPORTI ANOMALI
-                    </a>
-                  </div>
-                  <p class="font-semibold text-[#091522] pt-1">
-                    Qualora non venga utilizzato il modulo dedicato, il reclamo dovrà contenere obbligatoriamente le seguenti informazioni:
-                  </p>
-                  <ol class="list-decimal list-inside space-y-1 text-xs sm:text-sm text-slate-600">
-                    <li>Nome e cognome del Cliente</li>
-                    <li>Indirizzo della fornitura</li>
-                    <li>L’indirizzo di recapito (se diverso dall’indirizzo di fornitura) o l’indirizzo di posta elettronica presso il quale si desidera ricevere la risposta</li>
-                    <li>Il tipo di servizio oggetto del reclamo (energia elettrica)</li>
-                    <li>Il codice alfanumerico che identifica il punto di prelievo dell’energia elettrica (POD), oppure il Numero Cliente</li>
-                    <li>Una breve descrizione del reclamo</li>
-                    <li>Qualora il reclamo riguardi importi e/o rettifiche di fatturazione, l’indicazione dell’autolettura e della data di rilevazione</li>
-                  </ol>
-                  <p>
-                    Prima di inviare un reclamo scritto è possibile contattare <strong>RETE SOLARE SRL</strong> scrivendo a <a href="mailto:clienti@retesolare.it" class="text-[#1479d4] underline">clienti@retesolare.it</a> o chiamando il Numero Verde <strong>800 012 423</strong> oppure il Servizio Clienti <strong>+39 340 418 5692</strong>
-                  </p>
-                  <p>Un nostro consulente sarà a disposizione per fornire assistenza.</p>
-
-                  <div class="pt-3 border-t border-slate-200 space-y-2">
-                    <p class="font-bold text-[#091522]">1.2 Prescrizione degli importi</p>
-                    <p>In conformità alla normativa vigente e alle disposizioni di ARERA, <strong>RETE SOLARE SRL</strong> informa che i corrispettivi relativi alla fornitura di energia elettrica sono soggetti a prescrizione biennale.</p>
-                    <p>La disciplina della prescrizione biennale si applica ai clienti domestici e alle microimprese, come definiti dalla normativa vigente.</p>
-                    <p>Il diritto del venditore a richiedere il pagamento degli importi si prescrive in due anni a decorrere dalla data di esigibilità della fattura.</p>
-                    <p>Qualora una bolletta contenga importi riferiti a consumi risalenti a oltre due anni, tali somme saranno evidenziate come prescrivibili.</p>
-                    <p>In presenza di importi prescrivibili, il cliente è tenuto al pagamento esclusivamente delle somme riferite a consumi non prescritti.</p>
-                    <p>Il cliente può comunicare la volontà di eccepire la prescrizione inviando una richiesta scritta a <strong>RETE SOLARE SRL</strong> attraverso i canali di contatto indicati sul sito, specificando i dati della fornitura e il riferimento alla fattura interessata.</p>
-                    <p>La prescrizione non si applica nei casi in cui il ritardo nella fatturazione sia imputabile a comportamenti dolosi o colposi del cliente, come manomissioni del contatore o ostacoli alla rilevazione dei consumi.</p>
-                  </div>
-                </div>
-              </div>
-
-              <!-- 2. STANDARD DI QUALITÀ COMMERCIALE -->
-              <div class="border border-slate-200 rounded-lg overflow-hidden bg-white/95">
-                <button type="button" onclick="toggleAccordion(this)" class="w-full bg-[#f7f8f6] hover:bg-slate-100 text-[#091522] px-5 py-3.5 text-left text-xs font-bold tracking-wider uppercase flex items-center gap-3 transition">
-                  <span class="text-base font-extrabold leading-none text-[#1479d4] symbol">+</span>
-                  <span>STANDARD DI QUALITÀ COMMERCIALE</span>
-                </button>
-                <div class="hidden px-5 py-4 bg-white border-t border-slate-200 text-xs sm:text-sm text-slate-600 leading-relaxed space-y-3">
-                  <p class="font-bold text-[#091522]">Standard di qualità commerciale del servizio di vendita</p>
-                  <p>Nelle tabelle seguenti sono riportati i livelli di riferimento degli standard di qualità commerciali “specifici” e “generali” per il servizio di vendita dell’energia elettrica di cui all’allegato A della Delibera ARERA n. ARG/com/164/08 e s.m.i. (TIQV).</p>
-
-                  <p class="font-bold text-[#091522] uppercase text-xs tracking-wider pt-1">Standard specifici di qualità</p>
-                  <div class="overflow-x-auto border border-slate-200 rounded-lg">
-                    <table class="w-full text-left border-collapse text-xs">
-                      <thead>
-                        <tr class="bg-[#091522] text-white">
-                          <th class="p-2.5 font-bold">Indicatore</th>
-                          <th class="p-2.5 font-bold">Indennizzo 30 gg</th>
-                          <th class="p-2.5 font-bold">Indennizzo 60 gg</th>
-                          <th class="p-2.5 font-bold">Indennizzo 90 gg</th>
-                        </tr>
-                      </thead>
-                      <tbody class="divide-y divide-slate-200 text-slate-700">
-                        <tr>
-                          <td class="p-2.5">Mancato rispetto del tempo di risposta a reclami scritti</td>
-                          <td class="p-2.5 font-semibold">25 €</td>
-                          <td class="p-2.5 font-semibold">50 €</td>
-                          <td class="p-2.5 font-semibold">75 €</td>
-                        </tr>
-                        <tr>
-                          <td class="p-2.5">Mancato rispetto del tempo di rettifica di fatturazione</td>
-                          <td class="p-2.5 font-semibold">25 €</td>
-                          <td class="p-2.5 font-semibold">50 €</td>
-                          <td class="p-2.5 font-semibold">75 €</td>
-                        </tr>
-                        <tr>
-                          <td class="p-2.5">Mancato rispetto del tempo di rettifica di fatturazione quadrimestrale</td>
-                          <td class="p-2.5 font-semibold">25 €</td>
-                          <td class="p-2.5 font-semibold">50 €</td>
-                          <td class="p-2.5 font-semibold">75 €</td>
-                        </tr>
-                        <tr>
-                          <td class="p-2.5">Mancato rispetto del tempo di rettifica di doppia fatturazione</td>
-                          <td class="p-2.5 font-semibold">25 €</td>
-                          <td class="p-2.5 font-semibold">50 €</td>
-                          <td class="p-2.5 font-semibold">75 €</td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
-
-                  <p>
-                    In caso di mancato rispetto dei livelli specifici di qualità indicati – escludendo i tempi per l’eventuale acquisizione di dati tecnici dal Distributore Locale – <strong>RETE SOLARE SRL</strong> corrisponderà ai clienti un indennizzo automatico secondo le modalità previste dall’allegato A della Delibera ARERA n. ARG/com/164/08 e s.m.i., ma comunque entro 6 mesi dalla data di ricevimento della contestazione. La corresponsione dell’indennizzo automatico non esclude la possibilità per il cliente di richiedere nelle opportune sedi il risarcimento dell’eventuale danno ulteriore subito. L’indennizzo non è dovuto nei casi previsti dall’art. 19 del TIQV (es. causa di forza maggiore, eventi naturali eccezionali, scioperi senza preavviso).
-                  </p>
-
-                  <p class="font-bold text-[#091522] uppercase text-xs tracking-wider pt-1">Standard generali di qualità</p>
-                  <div class="overflow-x-auto border border-slate-200 rounded-lg">
-                    <table class="w-full text-left border-collapse text-xs">
-                      <thead>
-                        <tr class="bg-[#091522] text-white">
-                          <th class="p-2.5 font-bold">Indicatore</th>
-                          <th class="p-2.5 font-bold">Standard richiesto da ARERA</th>
-                          <th class="p-2.5 font-bold">Risultato ottenuto da RETE SOLARE</th>
-                        </tr>
-                      </thead>
-                      <tbody class="divide-y divide-slate-200 text-slate-700">
-                        <tr>
-                          <td class="p-2.5">Percentuale minima di risposte a richieste scritte di informazioni inviate entro il tempo massimo di 30 giorni solari</td>
-                          <td class="p-2.5 font-semibold">95%</td>
-                          <td class="p-2.5 font-extrabold text-[#091522]">100%</td>
-                        </tr>
-                        <tr>
-                          <td class="p-2.5">Percentuale minima di risposte motivate a richieste scritte di rettifica di fatturazione inviate entro il tempo massimo di 40 giorni solari</td>
-                          <td class="p-2.5 font-semibold">95%</td>
-                          <td class="p-2.5 font-extrabold text-[#091522]">100%</td>
-                        </tr>
-                        <tr>
-                          <td class="p-2.5">Percentuale minima di appuntamenti con il cliente finale entro il tempo massimo di 1 giorno lavorativo</td>
-                          <td class="p-2.5 font-semibold">95%</td>
-                          <td class="p-2.5 font-extrabold text-[#091522]">100%</td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
-
-                  <div class="space-y-1.5 pt-1">
-                    <p class="font-semibold text-[#091522]">Sono ulteriormente previsti i seguenti indennizzi automatici:</p>
-                    <ul class="list-disc list-inside space-y-1 text-xs sm:text-sm text-slate-600">
-                      <li>Indennizzo automatico per ritardi di emissione delle bollette sintetiche di periodo (TIF – Allegato A alla Delibera 463/2016/R/COM e s.m.i.)</li>
-                      <li>Indennizzi per la sospensione della fornitura avvenuta senza la comunicazione di costituzione in mora (TIMOE – Allegato A alla Delibera 258/2015/R/com e s.m.i.)</li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-
-              <!-- 3. CONCILIAZIONE E RISOLUZIONE DELLE CONTROVERSIE -->
-              <div class="border border-slate-200 rounded-lg overflow-hidden bg-white/95">
-                <button type="button" onclick="toggleAccordion(this)" class="w-full bg-[#f7f8f6] hover:bg-slate-100 text-[#091522] px-5 py-3.5 text-left text-xs font-bold tracking-wider uppercase flex items-center gap-3 transition">
-                  <span class="text-base font-extrabold leading-none text-[#1479d4] symbol">+</span>
-                  <span>CONCILIAZIONE E RISOLUZIONE DELLE CONTROVERSIE</span>
-                </button>
-                <div class="hidden px-5 py-4 bg-white border-t border-slate-200 text-xs sm:text-sm text-slate-600 leading-relaxed space-y-3">
-                  <p class="font-bold text-[#091522]">Servizio Conciliazione ARERA</p>
-                  <p>Il Servizio Conciliazione, istituito dall’Autorità di Regolazione per Energia Reti e Ambiente (ARERA), è una procedura gratuita e interamente online volta alla risoluzione delle controversie tra il Cliente finale e l’Operatore.</p>
-                  <p>Il Servizio Conciliazione ARERA è gestito da Acquirente Unico S.p.A. per conto dell’Autorità e si svolge in conformità alla normativa europea in materia di risoluzione alternativa delle controversie (ADR – Alternative Dispute Resolution).</p>
-                  <p>Il Servizio Conciliazione ARERA è iscritto nell’elenco degli organismi ADR europei in materia di consumo.</p>
-
-                  <p class="font-bold text-[#091522] pt-1">Chi può accedere al Servizio</p>
-                  <ul class="list-disc list-inside space-y-1 text-xs sm:text-sm text-slate-600">
-                    <li>Clienti domestici</li>
-                    <li>Clienti non domestici connessi in Bassa e Media Tensione (energia elettrica)</li>
-                    <li>Soggetti che sono al contempo produttori e clienti finali di energia elettrica (Prosumer)</li>
-                    <li>Soggetti che esercitano i servizi nei settori regolati dall’ARERA</li>
-                  </ul>
-
-                  <p>Il Cliente può partecipare direttamente alla procedura di conciliazione oppure farsi rappresentare da un delegato, munito di idonea procura, anche appartenente ad associazioni di consumatori o di categoria.</p>
-                  <p>La Parte che ha attivato la procedura deve comparire all’incontro fissato dal Conciliatore; in mancanza, la procedura verrà archiviata.</p>
-
-                  <p class="font-bold text-[#091522] pt-1">Quando e come è possibile accedere al Servizio</p>
-                  <p>Il Servizio di Conciliazione è attivabile esclusivamente dopo aver inviato un reclamo scritto a <strong>RETE SOLARE SRL</strong> e qualora:</p>
-                  <ul class="list-disc list-inside space-y-1 text-xs sm:text-sm text-slate-600">
-                    <li>sia stata ricevuta una risposta ritenuta insoddisfacente</li>
-                    <li>oppure siano decorsi 40 giorni dall’invio del reclamo senza aver ricevuto risposta</li>
-                  </ul>
-
-                  <p>È possibile presentare la domanda di conciliazione secondo le seguenti modalità:</p>
-                  <ul class="list-disc list-inside space-y-1 text-xs sm:text-sm text-slate-600">
-                    <li>Procedura online tramite sito web del Servizio Conciliazione</li>
-                    <li>Procedura offline tramite presentazione della domanda di conciliazione mediante posta, fax o eventuali altri canali indicati nel sito web del Servizio Conciliazione. La relativa documentazione potrà essere inviata a “Servizio Conciliazione presso Acquirente Unico S.p.A, v. Guidubaldo del Monte 45 (Roma)”, fax 06-80112087</li>
-                  </ul>
-
-                  <p class="font-bold text-[#091522] pt-1">Elementi obbligatori della domanda di conciliazione</p>
-                  <ol class="list-decimal list-inside space-y-1 text-xs sm:text-sm text-slate-600">
-                    <li>Nome del Cliente o utente finale e del delegato, ove presente</li>
-                    <li>Recapito telefonico e indirizzo di posta elettronica del Cliente o Utente finale o del delegato, ove presente</li>
-                    <li>Denominazione dell’Operatore</li>
-                    <li>POD o codice identificativo della fornitura cui si riferisce la domanda o, ove non disponibile, indirizzo della fornitura</li>
-                    <li>Oggetto, valore della controversia e descrizione della problematica lamentata, corredati dalla documentazione relativa e dell’indicazione delle ragioni della pretesa e degli eventuali elementi di prova</li>
-                  </ol>
-
-                  <p class="font-bold text-[#091522] pt-1">Documenti da allegare obbligatoriamente</p>
-                  <ol class="list-decimal list-inside space-y-1 text-xs sm:text-sm text-slate-600">
-                    <li>Copia del documento di identità in corso di validità della Parte</li>
-                    <li>Copia del reclamo o del rinvio in conciliazione disposto in sede giudiziale</li>
-                    <li>Copia della ricevuta o avviso di ricezione del reclamo da parte dell’Operatore, se presente</li>
-                    <li>Copia della risposta dell’Operatore, se presente</li>
-                    <li>Copia della delega al rappresentante della Parte con potere di conciliare e transigere e del documento di identità del delegato, ove sia presente il delegato</li>
-                    <li>Dichiarazioni, ai sensi dell’art. 76 del D.P.R. n. 445/00:
-                      <ul class="list-disc list-inside pl-5 mt-1 space-y-1">
-                        <li>Che per la controversia non sia pendente o non sia stato esperito un tentativo di conciliazione ai sensi dell’art. 3 del “TICO”</li>
-                        <li>Della data di invio del reclamo all’Operatore</li>
-                      </ul>
-                    </li>
-                    <li>Accettazione delle previsioni di cui agli articoli 12.3 e 12.4 del “TICO”</li>
-                  </ol>
-
-                  <p>La procedura si conclude entro e non oltre 90 giorni dalla presentazione della domanda completa di tutta la documentazione richiesta.</p>
-                  <p>Per esigenze motivate, è concedibile una proroga fino a 30 giorni, su richiesta del Servizio Conciliazione o su istanza congiunta delle Parti.</p>
-
-                  <div class="pt-1 space-y-1">
-                    <p class="font-bold text-[#091522]">Link Utili</p>
-                    <p>• Elenco ADR: <a href="https://www.arera.it/allegati/consumatori/ElencoOrganismiADR.xlsx" target="_blank" rel="noopener noreferrer" class="text-[#1479d4] underline break-all">https://www.arera.it/allegati/consumatori/ElencoOrganismiADR.xlsx</a></p>
-                    <p>• FAQ Servizio Conciliazione: <a href="https://www.sportelloperilconsumatore.it/risoluzione-controversie/faq-lo-sportello-0" target="_blank" rel="noopener noreferrer" class="text-[#1479d4] underline break-all">https://www.sportelloperilconsumatore.it/risoluzione-controversie/faq-lo-sportello-0</a></p>
-                    <p>• Accesso al Servizio Conciliazione: <a href="http://conciliazione.arera.it" target="_blank" rel="noopener noreferrer" class="text-[#1479d4] underline break-all">http://conciliazione.arera.it</a></p>
-                  </div>
-                </div>
-              </div>
-
-              <!-- 4. MIX ENERGETICO -->
-              <div class="border border-slate-200 rounded-lg overflow-hidden bg-white/95">
-                <button type="button" onclick="toggleAccordion(this)" class="w-full bg-[#f7f8f6] hover:bg-slate-100 text-[#091522] px-5 py-3.5 text-left text-xs font-bold tracking-wider uppercase flex items-center gap-3 transition">
-                  <span class="text-base font-extrabold leading-none text-[#1479d4] symbol">+</span>
-                  <span>MIX ENERGETICO</span>
-                </button>
-                <div class="hidden px-5 py-4 bg-white border-t border-slate-200 text-xs sm:text-sm text-slate-600 leading-relaxed space-y-3">
-                  <p>Il mix energetico rappresenta l’insieme delle fonti primarie utilizzate per la produzione dell’energia elettrica.</p>
-                  <p>In conformità alla normativa vigente, <strong>RETE SOLARE SRL</strong> riporta le informazioni relative:</p>
-                  <ul class="list-disc list-inside space-y-1 text-xs sm:text-sm text-slate-600">
-                    <li>al mix medio nazionale di energia elettrica immessa nel sistema elettrico italiano</li>
-                    <li>al mix energetico utilizzato per la produzione dell’energia elettrica venduta da <strong>RETE SOLARE SRL</strong></li>
-                  </ul>
-                  <p>I dati sono determinati dal Gestore dei Servizi Energetici (GSE).</p>
-
-                  <p class="font-bold text-[#091522] pt-1">Composizione del mix medio nazionale dei combustibili</p>
-                  <p>Come previsto dal Decreto del Ministero dello Sviluppo Economico del 31 luglio 2009, sono riportate le informazioni relative alla composizione del Mix Medio Nazionale di combustibili utilizzato per la produzione dell’energia elettrica immessa nel sistema elettrico italiano nel 2024, come pubblicate dal Gestore dei Servizi Energetici (GSE).</p>
-
-                  <p class="font-bold text-[#091522] uppercase text-xs tracking-wider pt-1">FUEL MIX RETE SOLARE</p>
-                </div>
-              </div>
-
-              <!-- 5. IMPOSTE E CONSUMI -->
-              <div class="border border-slate-200 rounded-lg overflow-hidden bg-white/95">
-                <button type="button" onclick="toggleAccordion(this)" class="w-full bg-[#f7f8f6] hover:bg-slate-100 text-[#091522] px-5 py-3.5 text-left text-xs font-bold tracking-wider uppercase flex items-center gap-3 transition">
-                  <span class="text-base font-extrabold leading-none text-[#1479d4] symbol">+</span>
-                  <span>IMPOSTE E CONSUMI</span>
-                </button>
-                <div class="hidden px-5 py-4 bg-white border-t border-slate-200 text-xs sm:text-sm text-slate-600 leading-relaxed space-y-3">
-                  <div>
-                    <p class="font-bold text-[#091522] mb-1">Imposte</p>
-                    <p>La bolletta indica l’aliquota delle imposte previste dalla normativa fiscale vigente, le quantità alle quali l’aliquota è applicata e l’importo dovuto.</p>
-                  </div>
-                  <div>
-                    <p class="font-bold text-[#091522] mb-1">Consumi</p>
-                    <p>I dati di consumo sono nella disponibilità dei seguenti soggetti:</p>
-                    <ul class="list-disc list-inside space-y-1 text-xs sm:text-sm text-slate-600 mt-1">
-                      <li>Distributore</li>
-                      <li>Sistema Informativo integrato</li>
-                      <li>Venditore</li>
-                    </ul>
-                    <p class="mt-1.5">Il Cliente può consultare i propri consumi storici tramite il Portale Consumi.</p>
-                  </div>
-                </div>
-              </div>
-
-              <!-- 6. DATI CATASTALI & PORTALE OFFERTE -->
-              <div class="border border-slate-200 rounded-lg overflow-hidden bg-white/95">
-                <button type="button" onclick="toggleAccordion(this)" class="w-full bg-[#f7f8f6] hover:bg-slate-100 text-[#091522] px-5 py-3.5 text-left text-xs font-bold tracking-wider uppercase flex items-center gap-3 transition">
-                  <span class="text-base font-extrabold leading-none text-[#1479d4] symbol">+</span>
-                  <span>DATI CATASTALI E PORTALE OFFERTE</span>
-                </button>
-                <div class="hidden px-5 py-4 bg-white border-t border-slate-200 text-xs sm:text-sm text-slate-600 leading-relaxed space-y-3">
-                  <div>
-                    <a href="#contatti" class="inline-block px-3.5 py-2 rounded bg-[#091522] text-[#b7df2d] text-xs font-bold uppercase tracking-wider hover:bg-[#133952] transition">
-                      SCARICA IL MODULO DATI CATASTALI
-                    </a>
-                  </div>
-                  <div class="pt-1 space-y-1">
-                    <p class="font-bold text-[#091522]">Portale Offerte</p>
-                    <p>Il Portale Offerte, realizzato e gestito da Acquirente Unico come disposto dall’ARERA, consente ai Clienti di confrontare tutte le offerte PLACET disponibili sul mercato.</p>
-                    <p>Vai al portale: <a href="https://www.ilportaleofferte.it/portaleOfferte/" target="_blank" rel="noopener noreferrer" class="text-[#1479d4] underline break-all">https://www.ilportaleofferte.it/portaleOfferte/</a></p>
-                  </div>
-                </div>
-              </div>
-
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- CONTATTI (RIPRISTINATO COME PRIMA) -->
+      <!-- CONTATTI -->
       <section id="contatti" class="py-16 relative z-10">
         <div class="max-w-4xl mx-auto px-6">
           <div class="text-center mb-10">
@@ -585,27 +266,323 @@
       </section>
     </div>
 
-    <!-- BARRA LATERALE VERDE LIME CONTINUA FINO IN FONDO (3/12) -->
-    <aside class="lg:col-span-3 lime-accent-panel text-[#091522] p-8 flex flex-col justify-between relative overflow-hidden border-t lg:border-t-0 lg:border-l border-[#9bc01d]">
+    <!-- BARRA LATERALE VERDE LIME CON TUTTO IL RIQUADRO INFO UTILI FINO IN FONDO (4/12) -->
+    <aside id="info" class="lg:col-span-4 lime-accent-panel text-[#091522] p-6 sm:p-8 relative overflow-hidden border-t lg:border-t-0 lg:border-l border-[#9bc01d]">
       <svg class="hidden lg:block absolute -right-8 top-10 w-44 h-64 opacity-25 pointer-events-none" viewBox="0 0 180 260" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <path d="M10 20L170 55L135 230L20 190Z" stroke="#091522" stroke-width="5"/>
         <line x1="170" y1="55" x2="20" y2="190" stroke="#091522" stroke-width="5"/>
       </svg>
 
-      <div class="relative z-10 sticky top-24">
-        <span class="text-[11px] font-extrabold uppercase tracking-widest text-[#091522]/75">Rete Solare Srl</span>
-        <h2 class="text-xl font-extrabold mt-1 mb-4">Forniture & Supporto Diretto</h2>
-        <ul class="space-y-3 text-xs sm:text-sm font-semibold text-[#091522]">
-          <li>• Energia elettrica per casa e impresa</li>
-          <li>• Lettura chiara della bolletta</li>
-          <li>• Volture, subentri e attivazioni</li>
-          <li>• Tutela e informativa ARERA</li>
-        </ul>
+      <div class="relative z-10 space-y-6">
+        <!-- Intestazione e logo del riquadro Info Utili -->
+        <div class="flex flex-col items-center text-center pb-4 border-b border-[#091522]/20">
+          <span class="text-[11px] font-extrabold uppercase tracking-widest text-[#091522]/80">Trasparenza e Tutela</span>
+          <h2 class="text-xl font-extrabold text-[#091522] uppercase tracking-widest mt-1">
+            INFO UTILI
+          </h2>
+          <div class="w-16 h-16 rounded-xl bg-white/95 border border-[#091522]/15 flex items-center justify-center mt-3 shadow-2xs">
+            <svg class="w-11 h-8" viewBox="0 0 64 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="3" y="6" width="52" height="32" rx="6" stroke="#091522" stroke-width="2.6"/>
+              <path d="M56 17H59.5C60.6 17 61.5 17.9 61.5 19V25C61.5 26.1 60.6 27 59.5 27H56" stroke="#28b8c9" stroke-width="2.6" stroke-linecap="round"/>
+              <rect x="11" y="13" width="10" height="18" rx="1.5" fill="#6ee048"/>
+              <rect x="24" y="13" width="11" height="18" rx="1.5" fill="#28b8c9"/>
+              <rect x="38" y="13" width="10" height="18" rx="1.5" fill="#1479d4"/>
+            </svg>
+          </div>
+          <span class="text-xs font-extrabold uppercase tracking-widest text-[#091522] mt-2">Rete Solare Srl</span>
+          <span class="text-[11px] text-[#091522]/75">Informative normate ARERA</span>
+        </div>
 
-        <div class="pt-6 mt-6 border-t border-[#091522]/20">
-          <a href="#contatti" class="text-xs font-extrabold uppercase tracking-wider underline underline-offset-4 hover:opacity-80">
-            Richiedi una verifica →
-          </a>
+        <!-- Fisarmonica Info Utili -->
+        <div class="space-y-2.5" id="accordionContainer">
+
+          <!-- 1. RECLAMI E PRESCRIZIONE BIENNALE -->
+          <div class="border border-[#091522]/20 rounded-lg overflow-hidden bg-white/95">
+            <button type="button" onclick="toggleAccordion(this)" class="w-full bg-[#f7f8f6] hover:bg-slate-100 text-[#091522] px-4 py-3 text-left text-xs font-bold tracking-wider uppercase flex items-center gap-2.5 transition">
+              <span class="text-base font-extrabold leading-none text-[#1479d4] symbol">+</span>
+              <span>RECLAMI</span>
+            </button>
+            <div class="hidden px-4 py-4 bg-white border-t border-slate-200 text-xs text-slate-600 leading-relaxed space-y-3">
+              <p>Per presentare un reclamo scritto, il Cliente può compilare l’apposito modulo e inviarlo attraverso uno dei seguenti canali:</p>
+              <div class="p-3 rounded-lg bg-[#f7f8f6] border border-slate-200 text-xs text-[#091522] space-y-1">
+                <p class="font-extrabold uppercase tracking-wide">RETE SOLARE SRL</p>
+                <p>• Email: <a href="mailto:clienti@retesolare.it" class="text-[#1479d4] underline">clienti@retesolare.it</a></p>
+                <p>• Numero Verde: 800 012 423</p>
+                <p>• Servizio Clienti: +39 340 418 5692</p>
+                <p>• Pec: <a href="mailto:retesolare@pec.it" class="text-[#1479d4] underline">retesolare@pec.it</a></p>
+                <p>• Posta: Via No Name</p>
+              </div>
+              <div class="flex flex-wrap gap-2 pt-1">
+                <a href="#contatti" class="inline-block px-3 py-2 rounded bg-[#091522] text-[#b7df2d] text-[10px] font-bold uppercase tracking-wider hover:bg-[#133952] transition">
+                  SCARICA IL MODULO RECLAMI SCRITTI
+                </a>
+                <a href="#contatti" class="inline-block px-3 py-2 rounded bg-[#1479d4] text-white text-[10px] font-bold uppercase tracking-wider hover:bg-[#1064b0] transition">
+                  SCARICA IL MODULO DI RECLAMO PER LA FATTURAZIONE DI IMPORTI ANOMALI
+                </a>
+              </div>
+              <p class="font-semibold text-[#091522] pt-1">
+                Qualora non venga utilizzato il modulo dedicato, il reclamo dovrà contenere obbligatoriamente le seguenti informazioni:
+              </p>
+              <ol class="list-decimal list-inside space-y-1 text-xs text-slate-600">
+                <li>Nome e cognome del Cliente</li>
+                <li>Indirizzo della fornitura</li>
+                <li>L’indirizzo di recapito (se diverso dall’indirizzo di fornitura) o l’indirizzo di posta elettronica presso il quale si desidera ricevere la risposta</li>
+                <li>Il tipo di servizio oggetto del reclamo (energia elettrica)</li>
+                <li>Il codice alfanumerico che identifica il punto di prelievo dell’energia elettrica (POD), oppure il Numero Cliente</li>
+                <li>Una breve descrizione del reclamo</li>
+                <li>Qualora il reclamo riguardi importi e/o rettifiche di fatturazione, l’indicazione dell’autolettura e della data di rilevazione</li>
+              </ol>
+              <p>
+                Prima di inviare un reclamo scritto è possibile contattare <strong>RETE SOLARE SRL</strong> scrivendo a <a href="mailto:clienti@retesolare.it" class="text-[#1479d4] underline">clienti@retesolare.it</a> o chiamando il Numero Verde <strong>800 012 423</strong> oppure il Servizio Clienti <strong>+39 340 418 5692</strong>
+              </p>
+              <p>Un nostro consulente sarà a disposizione per fornire assistenza.</p>
+
+              <div class="pt-3 border-t border-slate-200 space-y-2">
+                <p class="font-bold text-[#091522]">1.2 Prescrizione degli importi</p>
+                <p>In conformità alla normativa vigente e alle disposizioni di ARERA, <strong>RETE SOLARE SRL</strong> informa che i corrispettivi relativi alla fornitura di energia elettrica sono soggetti a prescrizione biennale.</p>
+                <p>La disciplina della prescrizione biennale si applica ai clienti domestici e alle microimprese, come definiti dalla normativa vigente.</p>
+                <p>Il diritto del venditore a richiedere il pagamento degli importi si prescrive in due anni a decorrere dalla data di esigibilità della fattura.</p>
+                <p>Qualora una bolletta contenga importi riferiti a consumi risalenti a oltre due anni, tali somme saranno evidenziate come prescrivibili.</p>
+                <p>In presenza di importi prescrivibili, il cliente è tenuto al pagamento esclusivamente delle somme riferite a consumi non prescritti.</p>
+                <p>Il cliente può comunicare la volontà di eccepire la prescrizione inviando una richiesta scritta a <strong>RETE SOLARE SRL</strong> attraverso i canali di contatto indicati sul sito, specificando i dati della fornitura e il riferimento alla fattura interessata.</p>
+                <p>La prescrizione non si applica nei casi in cui il ritardo nella fatturazione sia imputabile a comportamenti dolosi o colposi del cliente, come manomissioni del contatore o ostacoli alla rilevazione dei consumi.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. STANDARD DI QUALITÀ COMMERCIALE -->
+          <div class="border border-[#091522]/20 rounded-lg overflow-hidden bg-white/95">
+            <button type="button" onclick="toggleAccordion(this)" class="w-full bg-[#f7f8f6] hover:bg-slate-100 text-[#091522] px-4 py-3 text-left text-xs font-bold tracking-wider uppercase flex items-center gap-2.5 transition">
+              <span class="text-base font-extrabold leading-none text-[#1479d4] symbol">+</span>
+              <span>STANDARD DI QUALITÀ COMMERCIALE</span>
+            </button>
+            <div class="hidden px-4 py-4 bg-white border-t border-slate-200 text-xs text-slate-600 leading-relaxed space-y-3">
+              <p class="font-bold text-[#091522]">Standard di qualità commerciale del servizio di vendita</p>
+              <p>Nelle tabelle seguenti sono riportati i livelli di riferimento degli standard di qualità commerciali “specifici” e “generali” per il servizio di vendita dell’energia elettrica di cui all’allegato A della Delibera ARERA n. ARG/com/164/08 e s.m.i. (TIQV).</p>
+
+              <p class="font-bold text-[#091522] uppercase text-[11px] tracking-wider pt-1">Standard specifici di qualità</p>
+              <div class="overflow-x-auto border border-slate-200 rounded-lg">
+                <table class="w-full text-left border-collapse text-[11px]">
+                  <thead>
+                    <tr class="bg-[#091522] text-white">
+                      <th class="p-2 font-bold">Indicatore</th>
+                      <th class="p-2 font-bold">30 gg</th>
+                      <th class="p-2 font-bold">60 gg</th>
+                      <th class="p-2 font-bold">90 gg</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-slate-200 text-slate-700">
+                    <tr>
+                      <td class="p-2">Mancato rispetto del tempo di risposta a reclami scritti</td>
+                      <td class="p-2 font-semibold">25 €</td>
+                      <td class="p-2 font-semibold">50 €</td>
+                      <td class="p-2 font-semibold">75 €</td>
+                    </tr>
+                    <tr>
+                      <td class="p-2">Mancato rispetto del tempo di rettifica di fatturazione</td>
+                      <td class="p-2 font-semibold">25 €</td>
+                      <td class="p-2 font-semibold">50 €</td>
+                      <td class="p-2 font-semibold">75 €</td>
+                    </tr>
+                    <tr>
+                      <td class="p-2">Mancato rispetto del tempo di rettifica di fatturazione quadrimestrale</td>
+                      <td class="p-2 font-semibold">25 €</td>
+                      <td class="p-2 font-semibold">50 €</td>
+                      <td class="p-2 font-semibold">75 €</td>
+                    </tr>
+                    <tr>
+                      <td class="p-2">Mancato rispetto del tempo di rettifica di doppia fatturazione</td>
+                      <td class="p-2 font-semibold">25 €</td>
+                      <td class="p-2 font-semibold">50 €</td>
+                      <td class="p-2 font-semibold">75 €</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <p>
+                In caso di mancato rispetto dei livelli specifici di qualità indicati – escludendo i tempi per l’eventuale acquisizione di dati tecnici dal Distributore Locale – <strong>RETE SOLARE SRL</strong> corrisponderà ai clienti un indennizzo automatico secondo le modalità previste dall’allegato A della Delibera ARERA n. ARG/com/164/08 e s.m.i., ma comunque entro 6 mesi dalla data di ricevimento della contestazione. La corresponsione dell’indennizzo automatico non esclude la possibilità per il cliente di richiedere nelle opportune sedi il risarcimento dell’eventuale danno ulteriore subito. L’indennizzo non è dovuto nei casi previsti dall’art. 19 del TIQV (es. causa di forza maggiore, eventi naturali eccezionali, scioperi senza preavviso).
+              </p>
+
+              <p class="font-bold text-[#091522] uppercase text-[11px] tracking-wider pt-1">Standard generali di qualità</p>
+              <div class="overflow-x-auto border border-slate-200 rounded-lg">
+                <table class="w-full text-left border-collapse text-[11px]">
+                  <thead>
+                    <tr class="bg-[#091522] text-white">
+                      <th class="p-2 font-bold">Indicatore</th>
+                      <th class="p-2 font-bold">ARERA</th>
+                      <th class="p-2 font-bold">Rete Solare</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-slate-200 text-slate-700">
+                    <tr>
+                      <td class="p-2">Percentuale minima di risposte a richieste scritte di informazioni inviate entro il tempo massimo di 30 giorni solari</td>
+                      <td class="p-2 font-semibold">95%</td>
+                      <td class="p-2 font-extrabold text-[#091522]">100%</td>
+                    </tr>
+                    <tr>
+                      <td class="p-2">Percentuale minima di risposte motivate a richieste scritte di rettifica di fatturazione inviate entro il tempo massimo di 40 giorni solari</td>
+                      <td class="p-2 font-semibold">95%</td>
+                      <td class="p-2 font-extrabold text-[#091522]">100%</td>
+                    </tr>
+                    <tr>
+                      <td class="p-2">Percentuale minima di appuntamenti con il cliente finale entro il tempo massimo di 1 giorno lavorativo</td>
+                      <td class="p-2 font-semibold">95%</td>
+                      <td class="p-2 font-extrabold text-[#091522]">100%</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="space-y-1.5 pt-1">
+                <p class="font-semibold text-[#091522]">Sono ulteriormente previsti i seguenti indennizzi automatici:</p>
+                <ul class="list-disc list-inside space-y-1 text-xs text-slate-600">
+                  <li>Indennizzo automatico per ritardi di emissione delle bollette sintetiche di periodo (TIF – Allegato A alla Delibera 463/2016/R/COM e s.m.i.)</li>
+                  <li>Indennizzi per la sospensione della fornitura avvenuta senza la comunicazione di costituzione in mora (TIMOE – Allegato A alla Delibera 258/2015/R/com e s.m.i.)</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. CONCILIAZIONE E RISOLUZIONE DELLE CONTROVERSIE -->
+          <div class="border border-[#091522]/20 rounded-lg overflow-hidden bg-white/95">
+            <button type="button" onclick="toggleAccordion(this)" class="w-full bg-[#f7f8f6] hover:bg-slate-100 text-[#091522] px-4 py-3 text-left text-xs font-bold tracking-wider uppercase flex items-center gap-2.5 transition">
+              <span class="text-base font-extrabold leading-none text-[#1479d4] symbol">+</span>
+              <span>CONCILIAZIONE E RISOLUZIONE DELLE CONTROVERSIE</span>
+            </button>
+            <div class="hidden px-4 py-4 bg-white border-t border-slate-200 text-xs text-slate-600 leading-relaxed space-y-3">
+              <p class="font-bold text-[#091522]">Servizio Conciliazione ARERA</p>
+              <p>Il Servizio Conciliazione, istituito dall’Autorità di Regolazione per Energia Reti e Ambiente (ARERA), è una procedura gratuita e interamente online volta alla risoluzione delle controversie tra il Cliente finale e l’Operatore.</p>
+              <p>Il Servizio Conciliazione ARERA è gestito da Acquirente Unico S.p.A. per conto dell’Autorità e si svolge in conformità alla normativa europea in materia di risoluzione alternativa delle controversie (ADR – Alternative Dispute Resolution).</p>
+              <p>Il Servizio Conciliazione ARERA è iscritto nell’elenco degli organismi ADR europei in materia di consumo.</p>
+
+              <p class="font-bold text-[#091522] pt-1">Chi può accedere al Servizio</p>
+              <ul class="list-disc list-inside space-y-1 text-xs text-slate-600">
+                <li>Clienti domestici</li>
+                <li>Clienti non domestici connessi in Bassa e Media Tensione (energia elettrica)</li>
+                <li>Soggetti che sono al contempo produttori e clienti finali di energia elettrica (Prosumer)</li>
+                <li>Soggetti che esercitano i servizi nei settori regolati dall’ARERA</li>
+              </ul>
+
+              <p>Il Cliente può partecipare direttamente alla procedura di conciliazione oppure farsi rappresentare da un delegato, munito di idonea procura, anche appartenente ad associazioni di consumatori o di categoria.</p>
+              <p>La Parte che ha attivato la procedura deve comparire all’incontro fissato dal Conciliatore; in mancanza, la procedura verrà archiviata.</p>
+
+              <p class="font-bold text-[#091522] pt-1">Quando e come è possibile accedere al Servizio</p>
+              <p>Il Servizio di Conciliazione è attivabile esclusivamente dopo aver inviato un reclamo scritto a <strong>RETE SOLARE SRL</strong> e qualora:</p>
+              <ul class="list-disc list-inside space-y-1 text-xs text-slate-600">
+                <li>sia stata ricevuta una risposta ritenuta insoddisfacente</li>
+                <li>oppure siano decorsi 40 giorni dall’invio del reclamo senza aver ricevuto risposta</li>
+              </ul>
+
+              <p>È possibile presentare la domanda di conciliazione secondo le seguenti modalità:</p>
+              <ul class="list-disc list-inside space-y-1 text-xs text-slate-600">
+                <li>Procedura online tramite sito web del Servizio Conciliazione</li>
+                <li>Procedura offline tramite presentazione della domanda di conciliazione mediante posta, fax o eventuali altri canali indicati nel sito web del Servizio Conciliazione. La relativa documentazione potrà essere inviata a “Servizio Conciliazione presso Acquirente Unico S.p.A, v. Guidubaldo del Monte 45 (Roma)”, fax 06-80112087</li>
+              </ul>
+
+              <p class="font-bold text-[#091522] pt-1">Elementi obbligatori della domanda di conciliazione</p>
+              <ol class="list-decimal list-inside space-y-1 text-xs text-slate-600">
+                <li>Nome del Cliente o utente finale e del delegato, ove presente</li>
+                <li>Recapito telefonico e indirizzo di posta elettronica del Cliente o Utente finale o del delegato, ove presente</li>
+                <li>Denominazione dell’Operatore</li>
+                <li>POD o codice identificativo della fornitura cui si riferisce la domanda o, ove non disponibile, indirizzo della fornitura</li>
+                <li>Oggetto, valore della controversia e descrizione della problematica lamentata, corredati dalla documentazione relativa e dell’indicazione delle ragioni della pretesa e degli eventuali elementi di prova</li>
+              </ol>
+
+              <p class="font-bold text-[#091522] pt-1">Documenti da allegare obbligatoriamente</p>
+              <ol class="list-decimal list-inside space-y-1 text-xs text-slate-600">
+                <li>Copia del documento di identità in corso di validità della Parte</li>
+                <li>Copia del reclamo o del rinvio in conciliazione disposto in sede giudiziale</li>
+                <li>Copia della ricevuta o avviso di ricezione del reclamo da parte dell’Operatore, se presente</li>
+                <li>Copia della risposta dell’Operatore, se presente</li>
+                <li>Copia della delega al rappresentante della Parte con potere di conciliare e transigere e del documento di identità del delegato, ove sia presente il delegato</li>
+                <li>Dichiarazioni, ai sensi dell’art. 76 del D.P.R. n. 445/00:
+                  <ul class="list-disc list-inside pl-4 mt-1 space-y-1">
+                    <li>Che per la controversia non sia pendente o non sia stato esperito un tentativo di conciliazione ai sensi dell’art. 3 del “TICO”</li>
+                    <li>Della data di invio del reclamo all’Operatore</li>
+                  </ul>
+                </li>
+                <li>Accettazione delle previsioni di cui agli articoli 12.3 e 12.4 del “TICO”</li>
+              </ol>
+
+              <p>La procedura si conclude entro e non oltre 90 giorni dalla presentazione della domanda completa di tutta la documentazione richiesta.</p>
+              <p>Per esigenze motivate, è concedibile una proroga fino a 30 giorni, su richiesta del Servizio Conciliazione o su istanza congiunta delle Parti.</p>
+
+              <div class="pt-1 space-y-1">
+                <p class="font-bold text-[#091522]">Link Utili</p>
+                <p>• Elenco ADR: <a href="https://www.arera.it/allegati/consumatori/ElencoOrganismiADR.xlsx" target="_blank" rel="noopener noreferrer" class="text-[#1479d4] underline break-all">https://www.arera.it/allegati/consumatori/ElencoOrganismiADR.xlsx</a></p>
+                <p>• FAQ Servizio Conciliazione: <a href="https://www.sportelloperilconsumatore.it/risoluzione-controversie/faq-lo-sportello-0" target="_blank" rel="noopener noreferrer" class="text-[#1479d4] underline break-all">https://www.sportelloperilconsumatore.it/risoluzione-controversie/faq-lo-sportello-0</a></p>
+                <p>• Accesso al Servizio Conciliazione: <a href="http://conciliazione.arera.it" target="_blank" rel="noopener noreferrer" class="text-[#1479d4] underline break-all">http://conciliazione.arera.it</a></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. MIX ENERGETICO -->
+          <div class="border border-[#091522]/20 rounded-lg overflow-hidden bg-white/95">
+            <button type="button" onclick="toggleAccordion(this)" class="w-full bg-[#f7f8f6] hover:bg-slate-100 text-[#091522] px-4 py-3 text-left text-xs font-bold tracking-wider uppercase flex items-center gap-2.5 transition">
+              <span class="text-base font-extrabold leading-none text-[#1479d4] symbol">+</span>
+              <span>MIX ENERGETICO</span>
+            </button>
+            <div class="hidden px-4 py-4 bg-white border-t border-slate-200 text-xs text-slate-600 leading-relaxed space-y-3">
+              <p>Il mix energetico rappresenta l’insieme delle fonti primarie utilizzate per la produzione dell’energia elettrica.</p>
+              <p>In conformità alla normativa vigente, <strong>RETE SOLARE SRL</strong> riporta le informazioni relative:</p>
+              <ul class="list-disc list-inside space-y-1 text-xs text-slate-600">
+                <li>al mix medio nazionale di energia elettrica immessa nel sistema elettrico italiano</li>
+                <li>al mix energetico utilizzato per la produzione dell’energia elettrica venduta da <strong>RETE SOLARE SRL</strong></li>
+              </ul>
+              <p>I dati sono determinati dal Gestore dei Servizi Energetici (GSE).</p>
+
+              <p class="font-bold text-[#091522] pt-1">Composizione del mix medio nazionale dei combustibili</p>
+              <p>Come previsto dal Decreto del Ministero dello Sviluppo Economico del 31 luglio 2009, sono riportate le informazioni relative alla composizione del Mix Medio Nazionale di combustibili utilizzato per la produzione dell’energia elettrica immessa nel sistema elettrico italiano nel 2024, come pubblicate dal Gestore dei Servizi Energetici (GSE).</p>
+
+              <p class="font-bold text-[#091522] uppercase text-[11px] tracking-wider pt-1">FUEL MIX RETE SOLARE</p>
+            </div>
+          </div>
+
+          <!-- 5. IMPOSTE E CONSUMI -->
+          <div class="border border-[#091522]/20 rounded-lg overflow-hidden bg-white/95">
+            <button type="button" onclick="toggleAccordion(this)" class="w-full bg-[#f7f8f6] hover:bg-slate-100 text-[#091522] px-4 py-3 text-left text-xs font-bold tracking-wider uppercase flex items-center gap-2.5 transition">
+              <span class="text-base font-extrabold leading-none text-[#1479d4] symbol">+</span>
+              <span>IMPOSTE E CONSUMI</span>
+            </button>
+            <div class="hidden px-4 py-4 bg-white border-t border-slate-200 text-xs text-slate-600 leading-relaxed space-y-3">
+              <div>
+                <p class="font-bold text-[#091522] mb-1">Imposte</p>
+                <p>La bolletta indica l’aliquota delle imposte previste dalla normativa fiscale vigente, le quantità alle quali l’aliquota è applicata e l’importo dovuto.</p>
+              </div>
+              <div>
+                <p class="font-bold text-[#091522] mb-1">Consumi</p>
+                <p>I dati di consumo sono nella disponibilità dei seguenti soggetti:</p>
+                <ul class="list-disc list-inside space-y-1 text-xs text-slate-600 mt-1">
+                  <li>Distributore</li>
+                  <li>Sistema Informativo integrato</li>
+                  <li>Venditore</li>
+                </ul>
+                <p class="mt-1.5">Il Cliente può consultare i propri consumi storici tramite il Portale Consumi.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 6. DATI CATASTALI & PORTALE OFFERTE -->
+          <div class="border border-[#091522]/20 rounded-lg overflow-hidden bg-white/95">
+            <button type="button" onclick="toggleAccordion(this)" class="w-full bg-[#f7f8f6] hover:bg-slate-100 text-[#091522] px-4 py-3 text-left text-xs font-bold tracking-wider uppercase flex items-center gap-2.5 transition">
+              <span class="text-base font-extrabold leading-none text-[#1479d4] symbol">+</span>
+              <span>DATI CATASTALI E PORTALE OFFERTE</span>
+            </button>
+            <div class="hidden px-4 py-4 bg-white border-t border-slate-200 text-xs text-slate-600 leading-relaxed space-y-3">
+              <div>
+                <a href="#contatti" class="inline-block px-3 py-2 rounded bg-[#091522] text-[#b7df2d] text-[11px] font-bold uppercase tracking-wider hover:bg-[#133952] transition">
+                  SCARICA IL MODULO DATI CATASTALI
+                </a>
+              </div>
+              <div class="pt-1 space-y-1">
+                <p class="font-bold text-[#091522]">Portale Offerte</p>
+                <p>Il Portale Offerte, realizzato e gestito da Acquirente Unico come disposto dall’ARERA, consente ai Clienti di confrontare tutte le offerte PLACET disponibili sul mercato.</p>
+                <p>Vai al portale: <a href="https://www.ilportaleofferte.it/portaleOfferte/" target="_blank" rel="noopener noreferrer" class="text-[#1479d4] underline break-all">https://www.ilportaleofferte.it/portaleOfferte/</a></p>
+              </div>
+            </div>
+          </div>
+
         </div>
       </div>
     </aside>
