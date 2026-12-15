@@ -15,11 +15,8 @@
       background-color: #ffffff;
       color: #0b192c;
     }
-    .unified-light-surface {
-      background:
-        radial-gradient(circle at 82% 14%, rgba(2, 132, 199, 0.09) 0%, rgba(16, 185, 129, 0.06) 36%, rgba(255, 255, 255, 0) 68%),
-        radial-gradient(circle at 18% 58%, rgba(40, 184, 201, 0.06) 0%, rgba(255, 255, 255, 0) 62%),
-        linear-gradient(155deg, #ffffff 0%, #f6f9f8 48%, #e8f2f7 100%);
+    .unified-lime-surface {
+      background: linear-gradient(90deg, #ffffff 0%, #f9fcf3 52%, #e9f5c6 100%);
     }
     .hero-lead-phrase {
       color: #0f172a;
@@ -107,21 +104,21 @@
     </div>
   </header>
 
-  <!-- BLOCCO UNICO SFUMATO DALL'HERO FINO A FINE PAGINA -->
-  <div class="unified-light-surface">
+  <!-- BLOCCO UNICO SFUMATO DA BIANCO A LIME (SINISTRA -> DESTRA) -->
+  <div class="unified-lime-surface relative overflow-x-clip">
+
+    <!-- Pala eolica estesa dall'hero fino all'altezza della sezione Servizi -->
+    <svg class="hidden md:block absolute right-4 top-20 w-72 h-[34rem] opacity-20 pointer-events-none z-0" viewBox="0 0 240 540" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <line x1="150" y1="540" x2="150" y2="115" stroke="#091522" stroke-width="3.5"/>
+      <path d="M150 115L110 52M150 115L205 88M150 115L135 182" stroke="#059669" stroke-width="3.5" stroke-linecap="round"/>
+      <circle cx="150" cy="115" r="6" fill="#091522"/>
+    </svg>
 
     <!-- HERO CON FASCIA LIME LATERALE E SFONDO CHIARO -->
-    <section id="home" class="relative overflow-hidden border-b border-slate-200/80">
+    <section id="home" class="relative z-10">
       <div class="grid lg:grid-cols-12">
         <!-- Area Principale Chiara -->
         <div class="lg:col-span-9 text-[#091522] px-6 sm:px-10 py-16 md:py-24 relative">
-          <!-- SVG pale eoliche / linee di rete scure sullo sfondo -->
-          <svg class="hidden md:block absolute right-6 bottom-0 w-72 h-72 opacity-20 pointer-events-none" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <line x1="150" y1="240" x2="150" y2="95" stroke="#091522" stroke-width="3.5"/>
-            <path d="M150 95L110 32M150 95L205 68M150 95L135 162" stroke="#059669" stroke-width="3.5" stroke-linecap="round"/>
-            <circle cx="150" cy="95" r="6" fill="#091522"/>
-          </svg>
-
           <div class="max-w-2xl relative z-10">
             <div class="inline-flex items-center gap-2 bg-white/95 border border-emerald-200 rounded px-3 py-1 text-[11px] font-bold uppercase tracking-widest text-[#091522] mb-6 shadow-2xs">
               <span class="w-2 h-2 rounded-full bg-[#059669]"></span>
@@ -175,7 +172,7 @@
     </section>
 
     <!-- AZIENDA & SERVIZI -->
-    <section id="azienda" class="py-16 border-b border-slate-200/80">
+    <section id="azienda" class="py-16 relative z-10">
       <div class="max-w-6xl mx-auto px-6">
         <div class="grid md:grid-cols-12 gap-8 items-stretch">
 
@@ -248,7 +245,7 @@
     </section>
 
     <!-- INFO UTILI -->
-    <section id="info" class="py-16 border-b border-slate-200/80">
+    <section id="info" class="py-16 relative z-10">
       <div class="max-w-5xl mx-auto px-6">
         <div class="text-center mb-12">
           <span class="text-xs font-bold uppercase tracking-widest text-[#1479d4]">Trasparenza e Tutela</span>
@@ -567,7 +564,7 @@
     </section>
 
     <!-- CONTATTI -->
-    <section id="contatti" class="py-16">
+    <section id="contatti" class="py-16 relative z-10">
       <div class="max-w-4xl mx-auto px-6">
         <div class="text-center mb-10">
           <span class="text-xs font-bold uppercase tracking-widest text-[#1479d4]">Assistenza & Informazioni</span>
