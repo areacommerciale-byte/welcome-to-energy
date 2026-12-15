@@ -109,11 +109,18 @@
 
     <!-- COLONNA SINISTRA / CENTRALE (9/12) -->
     <div class="lg:col-span-9 relative">
-      <!-- Pala eolica ben visibile estesa fino all'altezza del riquadro Servizi -->
-      <svg class="hidden md:block absolute right-6 top-24 w-72 h-[33rem] opacity-30 pointer-events-none z-0" viewBox="0 0 240 520" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <line x1="150" y1="520" x2="150" y2="115" stroke="#091522" stroke-width="4"/>
-        <path d="M150 115L106 46M150 115L210 86M150 115L132 188" stroke="#091522" stroke-width="4" stroke-linecap="round"/>
-        <circle cx="150" cy="115" r="6.5" fill="#091522"/>
+      <!-- Pala eolica sfumata e allineata come prima -->
+      <svg class="hidden md:block absolute right-4 top-20 w-80 h-[36rem] opacity-20 pointer-events-none z-0" viewBox="0 0 240 520" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="windFade" x1="120" y1="30" x2="120" y2="520" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#091522" stop-opacity="0.85"/>
+            <stop offset="68%" stop-color="#091522" stop-opacity="0.35"/>
+            <stop offset="100%" stop-color="#091522" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <line x1="120" y1="520" x2="120" y2="125" stroke="url(#windFade)" stroke-width="4.5"/>
+        <path d="M120 125L76 56M120 125L182 96M120 125L102 198" stroke="url(#windFade)" stroke-width="4.5" stroke-linecap="round"/>
+        <circle cx="120" cy="125" r="7" fill="url(#windFade)"/>
       </svg>
 
       <!-- HERO -->
@@ -266,26 +273,21 @@
       </section>
     </div>
 
-    <!-- BARRA LATERALE VERDE LIME PIÙ STRETTA CONTINUA FINO IN FONDO (3/12) -->
+    <!-- BARRA LATERALE VERDE LIME CONTINUA FINO IN FONDO (3/12) -->
     <aside class="lg:col-span-3 lime-accent-panel text-[#091522] p-5 sm:p-6 relative overflow-hidden border-t lg:border-t-0 lg:border-l border-[#9bc01d]">
-      <svg class="hidden lg:block absolute -right-10 top-10 w-40 h-60 opacity-25 pointer-events-none" viewBox="0 0 180 260" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <path d="M10 20L170 55L135 230L20 190Z" stroke="#091522" stroke-width="5"/>
-        <line x1="170" y1="55" x2="20" y2="190" stroke="#091522" stroke-width="5"/>
-      </svg>
-
       <div class="relative z-10">
-        <!-- Blocco iniziale Forniture & Supporto Diretto -->
+        <!-- Blocco iniziale Forniture & Supporto Diretto con font leggermente aumentato -->
         <div>
-          <span class="text-[11px] font-extrabold uppercase tracking-widest text-[#091522]/75">Rete Solare Srl</span>
-          <h2 class="text-lg font-extrabold mt-1 mb-3.5">Forniture & Supporto Diretto</h2>
-          <ul class="space-y-2.5 text-xs font-semibold text-[#091522]">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-[#091522]/75">Rete Solare Srl</span>
+          <h2 class="text-xl font-extrabold mt-1 mb-4">Forniture & Supporto Diretto</h2>
+          <ul class="space-y-2.5 text-sm font-semibold text-[#091522]">
             <li>• Energia elettrica per casa e impresa</li>
             <li>• Lettura chiara della bolletta</li>
             <li>• Volture, subentri e attivazioni</li>
             <li>• Tutela e informativa ARERA</li>
           </ul>
           <div class="pt-4 mt-4 border-t border-[#091522]/20">
-            <a href="#contatti" class="text-xs font-extrabold uppercase tracking-wider underline underline-offset-4 hover:opacity-80">
+            <a href="#contatti" class="text-xs sm:text-sm font-extrabold uppercase tracking-wider underline underline-offset-4 hover:opacity-80">
               Richiedi una verifica →
             </a>
           </div>
